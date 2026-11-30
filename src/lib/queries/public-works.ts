@@ -1,5 +1,11 @@
 import { createClient } from "@/lib/supabase/server";
 import { officialFanzaImageUrl } from "@/lib/fanza/media";
+import {
+  isPublicSearchUnavailableError,
+  PublicSearchUnavailableError,
+  requireSuccessfulSearch,
+  searchWithFallback,
+} from "@/lib/queries/search-outcome";
 import type { Actress, PopularWork, WorkDetail } from "@/types/database";
 
 type WorkActress = Pick<Actress, "id" | "name" | "name_kana" | "profile_url">;
@@ -118,40 +124,41 @@ export async function searchVideos(query: string, limit = 24, offset = 0, sort: 
       else filtered = filtered.order("popularity", { ascending: false }).order("created_at", { ascending: false });
       filtered = filtered.order("id", { ascending: true });
       const { data, error } = await filtered.range(offset, offset + Math.min(Math.max(limit, 1), 100) - 1);
-      return error ? [] : toWorkDetails(data);
+      return toWorkDetails(requireSuccessfulSearch({ data, error }));
     }
-    const { data, error } = await supabase.rpc("search_videos", {
-      search_query: normalized,
-      sort_by: sort,
-      result_limit: Math.min(Math.max(limit, 1), 100),
-      result_offset: Math.max(offset, 0),
+    const rows = await searchWithFallback<unknown>({
+      primary: async () => supabase.rpc("search_videos", {
+        search_query: normalized,
+        sort_by: sort,
+        result_limit: Math.min(Math.max(limit, 1), 100),
+        result_offset: Math.max(offset, 0),
+      }),
+      fallback: async () => {
+        const safeQuery = normalized.replace(/[,%()]/g, " ").trim();
+        if (!safeQuery) return { data: null, error: new Error("SEARCH_FALLBACK_QUERY_EMPTY") };
+        const compactCode = safeQuery.replace(/[^a-zA-Z0-9]/g, "");
+        const codeMatch = compactCode.match(/^([a-zA-Z]+)(\d+)$/);
+        const hyphenCode = codeMatch ? `${codeMatch[1]}-${codeMatch[2]}` : safeQuery;
+        let fallbackQuery = supabase.from("videos").select("*").eq("is_published", true)
+          .or(`product_code.ilike.%${safeQuery}%,product_code.ilike.%${hyphenCode}%,title.ilike.%${safeQuery}%,actress_name.ilike.%${safeQuery}%,maker_name.ilike.%${safeQuery}%,series_name.ilike.%${safeQuery}%`);
+        if (sort === "new") fallbackQuery = fallbackQuery.order("created_at", { ascending: false });
+        else if (sort === "release") fallbackQuery = fallbackQuery.order("release_date", { ascending: false, nullsFirst: false });
+        else fallbackQuery = fallbackQuery.order("popularity", { ascending: false }).order("created_at", { ascending: false });
+        fallbackQuery = fallbackQuery.order("id", { ascending: true });
+        return fallbackQuery.range(
+          Math.max(offset, 0),
+          Math.max(offset, 0) + Math.min(Math.max(limit, 1), 100) - 1,
+        );
+      },
+      onFailure: ({ primary, fallback }) => {
+        console.warn("Search primary and fallback both failed:", { primary, fallback });
+      },
     });
-    if (error) {
-      const safeQuery = normalized.replace(/[,%()]/g, " ").trim();
-      if (!safeQuery) return [];
-      const compactCode = safeQuery.replace(/[^a-zA-Z0-9]/g, "");
-      const codeMatch = compactCode.match(/^([a-zA-Z]+)(\d+)$/);
-      const hyphenCode = codeMatch ? `${codeMatch[1]}-${codeMatch[2]}` : safeQuery;
-      let fallbackQuery = supabase.from("videos").select("*").eq("is_published", true)
-        .or(`product_code.ilike.%${safeQuery}%,product_code.ilike.%${hyphenCode}%,title.ilike.%${safeQuery}%,actress_name.ilike.%${safeQuery}%,maker_name.ilike.%${safeQuery}%,series_name.ilike.%${safeQuery}%`);
-      if (sort === "new") fallbackQuery = fallbackQuery.order("created_at", { ascending: false });
-      else if (sort === "release") fallbackQuery = fallbackQuery.order("release_date", { ascending: false, nullsFirst: false });
-      else fallbackQuery = fallbackQuery.order("popularity", { ascending: false }).order("created_at", { ascending: false });
-      fallbackQuery = fallbackQuery.order("id", { ascending: true });
-      const fallback = await fallbackQuery.range(
-        Math.max(offset, 0),
-        Math.max(offset, 0) + Math.min(Math.max(limit, 1), 100) - 1,
-      );
-      if (fallback.error) {
-        console.warn("Search is temporarily unavailable:", fallback.error.message);
-        return [];
-      }
-      return toWorkDetails(fallback.data);
-    }
-    return toWorkDetails(data);
+    return toWorkDetails(rows);
   } catch (error) {
+    if (isPublicSearchUnavailableError(error)) throw error;
     console.error("searchVideos failed:", error);
-    return [];
+    throw new PublicSearchUnavailableError();
   }
 }
 
@@ -170,7 +177,7 @@ export async function getWorkByCode(code: string) {
     .maybeSingle();
   if (error) {
     console.error("getWorkByCode failed:", error.message);
-    return null;
+    throw new PublicSearchUnavailableError();
   }
   if (data) {
     const work = toWorkDetail(data);

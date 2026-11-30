@@ -146,15 +146,15 @@ test("MyFans components contain no remote image or FANZA media reuse", async () 
   ]);
   assert.doesNotMatch(card, /next\/image|<img\b|officialFanzaImageUrl|getLegacyRuntimeThumbnailOverride/i);
   assert.doesNotMatch(detail, /next\/image|<img\b|officialFanzaImageUrl|getLegacyRuntimeThumbnailOverride/i);
-  assert.match(card, /work[.]placeholder[.]label/);
+  assert.match(card, /work[.]creatorName/);
   assert.match(detail, /canonicalCtaLabel/);
-  assert.match(detail, /showAffiliateCta && work[.]affiliateUrl/);
+  assert.match(detail, /resolveMyFansPublicCta[(]work[)]/);
 });
 
 test("MyFans affiliate CTA has an adjacent PR disclosure", async () => {
   const detail = await readFile(new URL("../src/components/myfans-public-work-detail.tsx", import.meta.url), "utf8");
   assert.match(detail, /PR \/ アフィリエイトリンクを含みます/u);
-  assert.match(detail, /rel="sponsored noreferrer"/u);
+  assert.match(detail, /rel=\{[ ]*cta[.]rel[ ]*\}/u);
 });
 
 test("disabled detail route fails closed before its database query", async () => {

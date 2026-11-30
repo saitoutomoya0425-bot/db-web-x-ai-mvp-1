@@ -109,12 +109,12 @@ export function isCanonicalMyFansPostUrl(value: string | null, externalPostId: s
 
 export function isValidMyFansAffiliateUrl(value: string | null) {
   const url = normalizedHttpsUrl(value);
-  return Boolean(
-    url &&
-    url.hostname.toLowerCase() === "link.affiliate.myfans.jp" &&
-    url.hash === "" &&
-    (url.pathname !== "/" || url.search !== ""),
-  );
+  if (!url || url.hash !== "") return false;
+  const host = url.hostname.toLowerCase();
+  if (host === "mfco.link") {
+    return url.search === "" && /^\/r\/[^/]+$/u.test(url.pathname);
+  }
+  return host === "link.affiliate.myfans.jp" && (url.pathname !== "/" || url.search !== "");
 }
 
 export function decideMyFansAffiliateCta(

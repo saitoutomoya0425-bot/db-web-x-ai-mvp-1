@@ -1,3 +1,6 @@
+import Link from "next/link";
+import { CatalogSections } from "@/components/catalog-sections";
+import { isMyFansPublicEnabled } from "@/lib/myfans/public-feature";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -38,7 +41,7 @@ export async function generateMetadata({
   const genre = params.genre?.slice(0, 100) ?? "";
   const maker = params.maker?.slice(0, 100) ?? "";
   return {
-    title: params.cursor ? "作品一覧（続き）" : "作品一覧",
+    title: params.cursor ? "AV作品一覧（続き）" : "AV作品一覧",
     description: "人気作品、新着作品、発売日順から作品を探せます。",
     alternates: { canonical: worksHref({ sort, genre, maker, cursor: params.cursor?.slice(0, 2048) }) },
     robots: { index: true, follow: true },
@@ -57,6 +60,7 @@ export default async function WorksPage({
   const cursor = params.cursor?.slice(0, 2048);
   const result = await getSourceAwareCatalogWorks({
     limit: 96,
+    source: "fanza",
     cursor,
     sort,
     genre: genre || undefined,
@@ -68,16 +72,18 @@ export default async function WorksPage({
     : null;
   return (
     <main className="mx-auto max-w-7xl px-5 py-12">
-      <Breadcrumbs items={[{ name: "トップ", href: "/" }, { name: "作品一覧" }]} />
+      <Breadcrumbs items={[{ name: "トップ", href: "/" }, { name: "AV作品一覧" }]} />
+      {isMyFansPublicEnabled() && <div className="mt-6"><CatalogSections active="av" /></div>}
       <div className="mt-6 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-black">作品一覧</h1>
-          <p className="mt-2 text-sm text-slate-400">人気・新着・発売日から作品を探せます。</p>
+          <h1 className="text-3xl font-black">AV作品一覧</h1>
+          <p className="mt-2 text-sm text-slate-400">品番・女優・メーカー・ジャンルからAV作品を探せます。</p>
         </div>
         <form className="flex gap-2">
           <input type="hidden" name="genre" value={genre} />
           <input type="hidden" name="maker" value={maker} />
-          <select name="sort" defaultValue={sort} className="rounded-lg border border-slate-700 bg-slate-900 px-3">
+          <label htmlFor="av-sort" className="sr-only">並び順</label>
+          <select id="av-sort" name="sort" defaultValue={sort} className="rounded-lg border border-slate-700 bg-slate-900 px-3">
             <option value="popular">人気順</option>
             <option value="newest">新着順</option>
             <option value="recommended">おすすめ順</option>
@@ -86,6 +92,7 @@ export default async function WorksPage({
           <button className="rounded-lg bg-violet-600 px-4 py-2 text-sm">適用</button>
         </form>
       </div>
+      <nav aria-label="AV作品の探し方" className="mt-5 flex flex-wrap gap-3 text-sm text-violet-300">{[{ href: "/search", label: "品番で探す" }, { href: "/rankings/actress", label: "女優で探す" }, { href: "/makers", label: "メーカーで探す" }, { href: "/genres", label: "ジャンルで探す" }].map(item => <Link key={item.href} href={item.href} className="rounded-lg border border-white/10 px-4 py-2 hover:bg-white/5">{item.label}</Link>)}</nav>
       <SourceAwarePaginatedWorkGrid works={result.works} nextHref={nextHref} className="mt-8" />
     </main>
   );

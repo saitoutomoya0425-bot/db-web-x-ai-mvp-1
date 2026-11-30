@@ -30,6 +30,13 @@ export type MyFansPublicWork = {
   };
 };
 
+export type MyFansPublicCta = {
+  href: string;
+  isAffiliate: boolean;
+  rel: "noreferrer" | "sponsored noreferrer";
+  showPrDisclosure: boolean;
+};
+
 const UUID_LIKE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const MEDIA_TYPES = new Set<MyFansPublicMediaType>(["text", "image", "video", "mixed", "unknown"]);
 const AFFILIATE_STATUSES = new Set<MyFansAffiliateLinkStatus>(["missing", "active", "ineligible", "revoked"]);
@@ -60,6 +67,26 @@ export function myFansMediaTypeLabel(mediaType: MyFansPublicMediaType) {
   if (mediaType === "text") return "テキスト";
   if (mediaType === "mixed") return "複合メディア";
   return null;
+}
+
+export function resolveMyFansPublicCta(
+  work: Pick<MyFansPublicWork, "affiliateLinkStatus" | "affiliateUrl" | "showAffiliateCta" | "canonicalOutboundUrl">,
+): MyFansPublicCta {
+  const affiliate = decideMyFansAffiliateCta(work.affiliateLinkStatus, work.affiliateUrl);
+  if (work.showAffiliateCta && affiliate.show && affiliate.url) {
+    return {
+      href: affiliate.url,
+      isAffiliate: true,
+      rel: "sponsored noreferrer",
+      showPrDisclosure: true,
+    };
+  }
+  return {
+    href: work.canonicalOutboundUrl,
+    isAffiliate: false,
+    rel: "noreferrer",
+    showPrDisclosure: false,
+  };
 }
 
 export function toMyFansPublicWork(

@@ -104,12 +104,14 @@ export async function getSourceAwareCatalogWorks(options: {
   sort?: CatalogSort;
   genre?: string;
   maker?: string;
+  source?: "all" | "fanza";
 } = {}) {
   const pageSize = boundedPageSize(options.limit);
   const enabled = isMyFansPublicEnabled();
-  const myFansUnavailable = !enabled || Boolean(options.genre || options.maker);
+  const myFansUnavailable = options.source === "fanza" || !enabled || Boolean(options.genre || options.maker);
   const contextHash = sourceAwareContextHash(JSON.stringify({
     kind: "catalog",
+    source: options.source ?? "all",
     sort: options.sort ?? "popular",
     genre: options.genre ?? "",
     maker: options.maker ?? "",
@@ -151,6 +153,7 @@ export async function searchSourceAwarePublicWorks(
     cursor?: string;
     sort?: SearchSort;
     filters?: SearchFilters;
+    source?: "all" | "fanza";
   } = {},
 ) {
   const pageSize = boundedPageSize(options.limit);
@@ -158,9 +161,10 @@ export async function searchSourceAwarePublicWorks(
   const filters = options.filters ?? {};
   const enabled = isMyFansPublicEnabled();
   const hasFanzaOnlyFilter = Boolean(filters.actress || filters.maker || filters.series);
-  const myFansUnavailable = !enabled || !query.trim() || hasFanzaOnlyFilter;
+  const myFansUnavailable = options.source === "fanza" || !enabled || !query.trim() || hasFanzaOnlyFilter;
   const contextHash = sourceAwareContextHash(JSON.stringify({
     kind: "search",
+    source: options.source ?? "all",
     query: query.trim(),
     sort,
     actress: filters.actress ?? "",
