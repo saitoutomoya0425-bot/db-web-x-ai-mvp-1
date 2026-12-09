@@ -4,6 +4,7 @@ import {
   type MyFansAffiliateLinkStatus,
 } from "./publication.ts";
 import type { MyFansApprovedPublicationProjection } from "@/types/database";
+import { resolveMyFansThumbnail, type MyFansThumbnail } from "./reviewed-thumbnails.ts";
 
 export type MyFansPublicMediaType = "text" | "image" | "video" | "mixed" | "unknown";
 
@@ -24,6 +25,7 @@ export type MyFansPublicWork = {
   affiliateLinkStatus: MyFansAffiliateLinkStatus;
   affiliateUrl: string | null;
   showAffiliateCta: boolean;
+  thumbnail: MyFansThumbnail | null;
   placeholder: {
     kind: "local_neutral";
     label: "画像は掲載していません";
@@ -131,6 +133,7 @@ export function toMyFansPublicWork(
     affiliateLinkStatus,
     affiliateUrl: affiliate.url,
     showAffiliateCta: affiliate.show,
+    thumbnail: resolveMyFansThumbnail(externalPostId.toLowerCase(), canonicalOutboundUrl),
     placeholder: {
       kind: "local_neutral",
       label: "画像は掲載していません",

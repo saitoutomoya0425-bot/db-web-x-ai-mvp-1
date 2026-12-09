@@ -107,7 +107,8 @@ test('missing, inactive and invalid affiliate links retain canonical fallback',(
  for(const patch of [{affiliate_link_status:'missing'},{affiliate_link_status:'revoked'},{affiliate_url:'https://mfco.link.evil.example/r/a'},{affiliate_url:'http://mfco.link/r/a'}]){const r={...row(),...patch};const cta=ui.resolveMyFansPublicCta(ui.toMyFansPublicWork(r));assert.equal(cta.href,r.canonical_outbound_url);assert.equal(cta.showPrDisclosure,false);assert.equal(cta.rel,'noreferrer');}
 });
 test('work detail renders one outbound CTA and return links to the creator',async()=>{
- const m=await moduleAt('src/components/myfans-public-work-detail.tsx',{'react/jsx-runtime':jsx,'next/link':{default:({children,...props})=>React.createElement('a',props,children)},'lucide-react':{ExternalLink:()=>null,ImageOff:()=>null},'@/components/breadcrumbs':{Breadcrumbs:()=>null},'@/lib/myfans/creator-directory':directory,'@/lib/myfans/public-ui':ui});
+ const artwork=await moduleAt('src/components/myfans-work-artwork.tsx',{'react/jsx-runtime':jsx,react:React,'next/image':{default:()=>null},'lucide-react':{ImageOff:()=>null}});
+ const m=await moduleAt('src/components/myfans-public-work-detail.tsx',{'react/jsx-runtime':jsx,'next/link':{default:({children,...props})=>React.createElement('a',props,children)},'lucide-react':{ExternalLink:()=>null,ImageOff:()=>null},'@/components/breadcrumbs':{Breadcrumbs:()=>null},'@/components/myfans-work-artwork':artwork,'@/lib/myfans/creator-directory':directory,'@/lib/myfans/public-ui':ui});
  const w=ui.toMyFansPublicWork(row()); const html=renderToStaticMarkup(React.createElement(m.MyFansPublicWorkDetail,{work:w}));
  assert.equal((html.match(/target="_blank"/g)||[]).length,1);assert.ok(html.includes(`href="${w.affiliateUrl}"`));assert.ok(html.includes('rel="sponsored noreferrer"'));assert.ok(html.includes('PR / アフィリエイトリンクを含みます'));assert.ok(html.includes('href="/creators/myfans/creator-a"'));assert.ok(!html.includes('<img'));
 });
