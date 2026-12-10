@@ -1,0 +1,179 @@
+{
+  "source_file": "myfans-thumbnails-29-20261210.json",
+  "requested_count": 17,
+  "saved_count": 17,
+  "failed_count": 0,
+  "duplicate_image_groups": [],
+  "items": [
+    {
+      "post_id": "190fb19d-d0ef-4567-936a-e6256e0a1598",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/190fb19d-d0ef-4567-936a-e6256e0a1598/image20260108-1-9txflm.webp",
+      "status": "saved",
+      "filename": "images/190fb19d-d0ef-4567-936a-e6256e0a1598/image20260108-1-9txflm.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "668dc1e79dc15ff552265b191cc89429ae5ed21c2977da2f204a28e235f5b44d",
+      "size_bytes": 28370
+    },
+    {
+      "post_id": "014f7f69-1017-44b4-b204-b7ff1563aef7",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/014f7f69-1017-44b4-b204-b7ff1563aef7/image20260103-1-j0ctok.webp",
+      "status": "saved",
+      "filename": "images/014f7f69-1017-44b4-b204-b7ff1563aef7/image20260103-1-j0ctok.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "4abd7eb0de8deda311d93f0e9f227f1f8c22886ab55ab46eb595de615e0f4e4d",
+      "size_bytes": 38002
+    },
+    {
+      "post_id": "1c57bc0f-83ab-41a8-b3e3-4e025736ee25",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/1c57bc0f-83ab-41a8-b3e3-4e025736ee25/image20260212-1-xhmtv7.webp",
+      "status": "saved",
+      "filename": "images/1c57bc0f-83ab-41a8-b3e3-4e025736ee25/image20260212-1-xhmtv7.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "79d86d50e066d6ae1089457628c320d9b531e28438ef11ad93acda4682f301ea",
+      "size_bytes": 52958
+    },
+    {
+      "post_id": "70c05340-abca-4bb1-a850-3c7641d8f2b7",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/70c05340-abca-4bb1-a850-3c7641d8f2b7/image20251230-1-9uf0lt.webp",
+      "status": "saved",
+      "filename": "images/70c05340-abca-4bb1-a850-3c7641d8f2b7/image20251230-1-9uf0lt.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "21c36786dc4364c5773f1103ad6da5b440e5c3bb5a030a1bec9a6502c6f3692f",
+      "size_bytes": 73330
+    },
+    {
+      "post_id": "2b2b9e6a-cff6-4582-a877-c39f4ca6d42b",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/2b2b9e6a-cff6-4582-a877-c39f4ca6d42b/image20251229-1-xaw1ix.webp",
+      "status": "saved",
+      "filename": "images/2b2b9e6a-cff6-4582-a877-c39f4ca6d42b/image20251229-1-xaw1ix.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "d1258060d7fa815fa17dfb2ec63df76c32e945b13f926aab8a41d00c05433320",
+      "size_bytes": 62878
+    },
+    {
+      "post_id": "8024b6da-736c-4f7e-9d7f-54dee3b1542b",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/8024b6da-736c-4f7e-9d7f-54dee3b1542b/image20251229-1-93qnn0.webp",
+      "status": "saved",
+      "filename": "images/8024b6da-736c-4f7e-9d7f-54dee3b1542b/image20251229-1-93qnn0.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "a75bc3161079df1d5acc82edc3a640c336d1a2de6a4ddd737502eb7f0a3015f4",
+      "size_bytes": 22902
+    },
+    {
+      "post_id": "083f8879-e48f-4177-b40d-9e49ec4da9c3",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/083f8879-e48f-4177-b40d-9e49ec4da9c3/image20251128-1-dptg15.webp",
+      "status": "saved",
+      "filename": "images/083f8879-e48f-4177-b40d-9e49ec4da9c3/image20251128-1-dptg15.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "1c62ba7bb15cf6a9678ad3b1131de1afbd728b53bf8b94e54b696a1b9dd68c04",
+      "size_bytes": 36784
+    },
+    {
+      "post_id": "88b8d8b9-1a3f-4e1e-ac23-1e4612f642b9",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/88b8d8b9-1a3f-4e1e-ac23-1e4612f642b9/image20251225-1-rfb7qe.webp",
+      "status": "saved",
+      "filename": "images/88b8d8b9-1a3f-4e1e-ac23-1e4612f642b9/image20251225-1-rfb7qe.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "d24da91c4084357991d2ee10252c9be00c63f506a3493534cd597a464e244584",
+      "size_bytes": 26588
+    },
+    {
+      "post_id": "109bbfa0-0c9b-4ba4-a294-8c2f580195b8",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/109bbfa0-0c9b-4ba4-a294-8c2f580195b8/image20260111-1-6jxp0b.webp",
+      "status": "saved",
+      "filename": "images/109bbfa0-0c9b-4ba4-a294-8c2f580195b8/image20260111-1-6jxp0b.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "8f2a684cf1dd1ea5e5279aa2b3b1d324c31b6d32e4c7d6699df521ddec7c4a24",
+      "size_bytes": 32672
+    },
+    {
+      "post_id": "12d10c40-91ee-464d-a0db-a21c3b10b5d7",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/12d10c40-91ee-464d-a0db-a21c3b10b5d7/image20251209-1-gu7bwi.webp",
+      "status": "saved",
+      "filename": "images/12d10c40-91ee-464d-a0db-a21c3b10b5d7/image20251209-1-gu7bwi.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "219ea3972e169db8113311c047354a6c2aed89f3954f673cf3e113d6b4f9fb03",
+      "size_bytes": 22922
+    },
+    {
+      "post_id": "1a0f7120-2958-40ea-a519-ecb4ba36a7f3",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/1a0f7120-2958-40ea-a519-ecb4ba36a7f3/image20260109-1-ie5djt.webp",
+      "status": "saved",
+      "filename": "images/1a0f7120-2958-40ea-a519-ecb4ba36a7f3/image20260109-1-ie5djt.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "e621312d6e27040fa3d45ddaf9d700a922927a28e20310aedbde9f77f4833e56",
+      "size_bytes": 40692
+    },
+    {
+      "post_id": "594b8020-7883-446b-85d4-5b29851ad675",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/594b8020-7883-446b-85d4-5b29851ad675/image20260121-1-iqo6sh.webp",
+      "status": "saved",
+      "filename": "images/594b8020-7883-446b-85d4-5b29851ad675/image20260121-1-iqo6sh.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "dc0678688a68ff0e2ad5347d8c93c8714156e45d90f1827361d64fd092d17271",
+      "size_bytes": 24724
+    },
+    {
+      "post_id": "775369aa-edc6-4613-8dd0-a06df9bce22d",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/775369aa-edc6-4613-8dd0-a06df9bce22d/image20251226-1-be1zfh.webp",
+      "status": "saved",
+      "filename": "images/775369aa-edc6-4613-8dd0-a06df9bce22d/image20251226-1-be1zfh.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "db53a061a999ae6239598093bafaa23be841e9a752978f1a44a824bea245b9f8",
+      "size_bytes": 31452
+    },
+    {
+      "post_id": "7f7e0c15-f0b0-43e8-bfbf-d1caefa2f625",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post_image/square_image/b7b85098-a126-4712-b960-6294bab59756/image20260118-1-8er5s2.webp",
+      "status": "saved",
+      "filename": "images/b7b85098-a126-4712-b960-6294bab59756/image20260118-1-8er5s2.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "e4835bfe9076bf532ed0111913ae87ae0392d275b170a50981f7bf97e86dc38f",
+      "size_bytes": 12714
+    },
+    {
+      "post_id": "93fd6e6e-8387-40c5-af55-2fcefe7961c0",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/93fd6e6e-8387-40c5-af55-2fcefe7961c0/image20260120-1-8x6dpp.webp",
+      "status": "saved",
+      "filename": "images/93fd6e6e-8387-40c5-af55-2fcefe7961c0/image20260120-1-8x6dpp.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "58b19538f3ac9dfe6d96732eed2942fbc868f069e8a739cf60a90661e7aab9de",
+      "size_bytes": 75420
+    },
+    {
+      "post_id": "ae6e69ec-07bd-404e-a65a-2a8fd0b35ff2",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/ae6e69ec-07bd-404e-a65a-2a8fd0b35ff2/image20251108-1-o0rpvg.webp",
+      "status": "saved",
+      "filename": "images/ae6e69ec-07bd-404e-a65a-2a8fd0b35ff2/image20251108-1-o0rpvg.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "eedf76a20124c054ec4c1480c33993a0b8cb592c102ac889869838760a807966",
+      "size_bytes": 69358
+    },
+    {
+      "post_id": "081f7519-01f5-4017-90d3-05b3a6ea409d",
+      "source_image_url": "https://content.mfcdn.jp/uploads/post/thumbnail_image/081f7519-01f5-4017-90d3-05b3a6ea409d/image20251222-1-gxjx7g.webp",
+      "status": "saved",
+      "filename": "images/081f7519-01f5-4017-90d3-05b3a6ea409d/image20251222-1-gxjx7g.webp",
+      "width_px": 756,
+      "height_px": 756,
+      "sha256": "f6b2b2a484ca897cc0f7c304e52574d242c4ec960c3d3c35d2515cdd562f9e10",
+      "size_bytes": 41478
+    }
+  ]
+}
