@@ -12,8 +12,20 @@ const canonicalUrl = `https://myfans.jp/posts/${postId}`;
 const record = { postId, canonicalUrl, sha256: "a".repeat(64), width: 800, height: 600, approvalRef: "synthetic-test-only" };
 const render = thumbnail => renderToStaticMarkup(createElement(MyFansWorkArtwork, { thumbnail, title: "表示テスト" }));
 
-test("no supplied images means no invented images or requests", () => {
-  assert.equal(reviewedMyFansThumbnails.length, 0);
+test("all 17 supplied thumbnails render with their exact local asset and dimensions", () => {
+  assert.equal(reviewedMyFansThumbnails.length, 17);
+  assert.equal(new Set(reviewedMyFansThumbnails.map(record => record.postId)).size, 17);
+  for (const record of reviewedMyFansThumbnails) {
+    const thumbnail = resolveMyFansThumbnail(record.postId, record.canonicalUrl);
+    assert.ok(thumbnail);
+    const html = render(thumbnail);
+    assert.ok(html.includes(`src="/images/myfans/${record.postId}.${record.sha256}.webp"`));
+    assert.match(html, /width="756" height="756"/);
+    assert.doesNotMatch(html, /画像未掲載|content\.mfcdn\.jp/);
+  }
+});
+
+test("an unregistered work has no invented images or requests", () => {
   const image = resolveMyFansThumbnail(postId, canonicalUrl);
   assert.equal(image, null);
   const html = render(image);
