@@ -12,6 +12,9 @@ const root = path.resolve(
 const nextImageModuleUrl = pathToFileURL(
   createRequire(import.meta.url).resolve("next/image.js"),
 ).href;
+const nextLinkModuleUrl = pathToFileURL(
+  createRequire(import.meta.url).resolve("next/link.js"),
+).href;
 
 async function sourceModulePath(specifier) {
   const base = path.join(root, "src", specifier.slice(2));
@@ -36,6 +39,9 @@ export async function resolve(specifier, context, nextResolve) {
   if (specifier === "next/image") {
     return { url: "thumbnail-test:next-image", shortCircuit: true };
   }
+  if (specifier === "next/link") {
+    return { url: "thumbnail-test:next-link", shortCircuit: true };
+  }
   if (specifier.startsWith("@/")) {
     const candidate = await sourceModulePath(specifier);
     if (!candidate) throw new Error(`UNRESOLVED_TEST_ALIAS:${specifier}`);
@@ -49,6 +55,13 @@ export async function load(url, context, nextLoad) {
     return {
       format: "module",
       source: `import nextImageModule from ${JSON.stringify(nextImageModuleUrl)}; export default nextImageModule.default;`,
+      shortCircuit: true,
+    };
+  }
+  if (url === "thumbnail-test:next-link") {
+    return {
+      format: "module",
+      source: `import nextLinkModule from ${JSON.stringify(nextLinkModuleUrl)}; export default nextLinkModule.default;`,
       shortCircuit: true,
     };
   }
@@ -78,6 +91,14 @@ export async function load(url, context, nextLoad) {
     return {
       format: "module",
       source: output.outputText,
+      shortCircuit: true,
+    };
+  }
+  if (url.endsWith(".json")) {
+    const source = await fs.readFile(fileURLToPath(url), "utf8");
+    return {
+      format: "module",
+      source: `export default ${source};`,
       shortCircuit: true,
     };
   }

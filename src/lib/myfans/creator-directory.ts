@@ -1,10 +1,12 @@
 import type { MyFansPublicWork } from "./public-ui.ts";
+import { resolveMyFansCreatorImages, type MyFansCreatorImages } from "./creator-images.ts";
 
 export type PublicCreator = {
   slug: string;
   name: string;
   href: string;
   source: "MyFans";
+  images: MyFansCreatorImages | null;
 };
 
 export function isCreatorSlug(value: unknown): value is string {
@@ -30,6 +32,7 @@ export function creatorDirectoryPage(works: readonly Pick<MyFansPublicWork, "cre
       name: work.creatorName,
       href: creatorHref(work.creatorProfileSlug),
       source: "MyFans",
+      images: resolveMyFansCreatorImages(work.creatorProfileSlug),
     });
   }
   const creators = [...unique.values()].slice(0, limit);
