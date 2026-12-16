@@ -21,6 +21,9 @@ const { CreatorProfileHero } = await import("../src/components/creator-profile-h
 const root = path.resolve(new URL("..", import.meta.url).pathname);
 
 function imageDimensions(buffer) {
+  if (buffer.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) {
+    return { width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
+  }
   if (buffer.subarray(0, 6).toString("ascii") === "GIF89a" || buffer.subarray(0, 6).toString("ascii") === "GIF87a") {
     return { width: buffer.readUInt16LE(6), height: buffer.readUInt16LE(8) };
   }
@@ -60,19 +63,21 @@ function work(slug, name) {
   return { creatorProfileSlug: slug, creatorName: name };
 }
 
-test("12 creators bind 24 approved local files by exact official profile slug", async () => {
-  assert.equal(reviewedMyFansCreatorImages.length, 12);
-  assert.equal(new Set(reviewedMyFansCreatorImages.map((record) => record.slug)).size, 12);
+test("29 creators bind 47 approved local files by exact official profile slug", async () => {
+  assert.equal(reviewedMyFansCreatorImages.length, 29);
+  assert.equal(new Set(reviewedMyFansCreatorImages.map((record) => record.slug)).size, 29);
   const allPosts = new Set();
   const allSources = new Set();
 
   for (const record of reviewedMyFansCreatorImages) {
     assert.equal(new URL(record.profileUrl).pathname, `/${record.slug}`);
-    assert.equal(new URL(record.affiliateCreatorUrl).pathname, `/affiliates/search/creators/${record.slug}`);
+    if (record.affiliateCreatorUrl) {
+      assert.equal(new URL(record.affiliateCreatorUrl).pathname, `/affiliates/search/creators/${record.slug}`);
+    }
     assert.equal(resolveMyFansCreatorImages(record.slug), record);
     for (const postId of record.syncedPostUuids) allPosts.add(postId);
 
-    for (const image of [record.avatar, record.cover]) {
+    for (const image of [record.avatar, record.cover].filter(Boolean)) {
       assert.ok(image.src.startsWith("/images/myfans/creators/"));
       assert.equal(allSources.has(image.src), false);
       allSources.add(image.src);
@@ -83,11 +88,51 @@ test("12 creators bind 24 approved local files by exact official profile slug", 
     }
   }
 
-  assert.equal(allSources.size, 24);
+  assert.equal(allSources.size, 47);
   assert.equal(allPosts.size, 17);
   assert.deepEqual([...allPosts].sort(), reviewedMyFansThumbnails.map((record) => record.postId).sort());
   assert.equal(resolveMyFansCreatorImages("aoi_s"), null, "slug matching remains case-sensitive");
   assert.equal(resolveMyFansCreatorImages("unknown-creator"), null);
+});
+
+test("2026-12-16 acquisition records exact profile identity, image role, and missing-role evidence", async () => {
+  const manifestPath = path.join(root, "docs/myfans-creator-images-20-20261216.json");
+  const manifestBytes = await fs.readFile(manifestPath);
+  const manifest = JSON.parse(manifestBytes);
+  assert.equal(manifest.schemaVersion, "okazudb-myfans-creator-image-acquisition-v1");
+  assert.equal(manifest.targetSlugs.length, 20);
+  assert.equal(new Set(manifest.targetSlugs).size, 20);
+  assert.equal(manifest.records.length, 20);
+
+  const complete = manifest.records.filter((record) => record.status === "ACQUIRED_COMPLETE");
+  const partial = manifest.records.filter((record) => record.status === "ACQUIRED_PARTIAL");
+  const none = manifest.records.filter((record) => record.status === "NO_CREATOR_IMAGES");
+  assert.equal(complete.length, 6);
+  assert.equal(partial.length, 11);
+  assert.equal(none.length, 3);
+
+  for (const record of manifest.records) {
+    assert.equal(new URL(record.profileUrl).pathname, `/${record.slug}`);
+    assert.equal(record.evidence.pathname, `/${record.slug}`);
+    const mapped = resolveMyFansCreatorImages(record.slug);
+    if (record.avatar || record.cover) {
+      assert.ok(mapped, `${record.slug} has acquired creator artwork`);
+    } else {
+      assert.equal(mapped, null, `${record.slug} retains the site fallback`);
+    }
+    for (const role of ["avatar", "cover"]) {
+      const image = record[role];
+      if (!image) continue;
+      assert.equal(image.role, role);
+      assert.equal(image.repositoryPath, `public${image.src}`);
+      assert.equal(mapped?.[role]?.sha256, image.sha256);
+      const sourcePath = new URL(image.sourceUrl).pathname;
+      if (role === "avatar") assert.ok(sourcePath.includes("/uploads/users/images/profile/image/"));
+      if (role === "cover") assert.ok(
+        sourcePath.includes("/uploads/user/banner_image/") || sourcePath.includes("/uploads/users/images/header/image/"),
+      );
+    }
+  }
 });
 test("creator card and profile hero render the creator cover and avatar without using work thumbnails", () => {
   const record = reviewedMyFansCreatorImages[0];
@@ -103,6 +148,20 @@ test("creator card and profile hero render the creator cover and avatar without 
   assert.ok(card.includes(`data-creator-slug="${record.slug}"`));
   assert.ok(hero.includes(`${record.name}のカバー画像`));
   assert.ok(hero.includes(`${record.name}のプロフィール画像`));
+});
+
+test("a creator with only a cover keeps the avatar fallback on cards and profiles", () => {
+  const record = resolveMyFansCreatorImages("_sena");
+  assert.ok(record?.cover);
+  assert.equal(record.avatar, undefined);
+  const creator = creatorDirectoryPage([work(record.slug, record.name)], 1, false).creators[0];
+  const card = renderToStaticMarkup(createElement(CreatorCard, { creator }));
+  const hero = renderToStaticMarkup(createElement(CreatorProfileHero, { creator }));
+  for (const html of [card, hero]) {
+    assert.ok(html.includes(record.cover.src));
+    assert.match(html, /data-creator-avatar="fallback"/);
+    assert.doesNotMatch(html, /\/images\/myfans\/[0-9a-f]{8}-[0-9a-f-]{27}/);
+  }
 });
 
 test("unregistered creators retain the initials and gradient fallback", () => {

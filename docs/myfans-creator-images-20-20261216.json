@@ -1,0 +1,631 @@
+{
+  "schemaVersion": "okazudb-myfans-creator-image-acquisition-v1",
+  "createdAt": "2026-12-16T09:36:48.836Z",
+  "browser": "Chrome 150 Profile 2 via authorized chrome-devtools-mcp autoConnect",
+  "sourceRule": "Exact supplied profile slug; visible role-specific profile/header image elements; no work thumbnails, generated URL, or private API",
+  "targetSlugs": [
+    "__rose001",
+    "_kouta_kouta_",
+    "_sena",
+    "_yui__ura",
+    "7d675e",
+    "a53fdk",
+    "aaaabbbccc",
+    "adult_circle",
+    "akito.uraaka2",
+    "alain",
+    "alice_anananan",
+    "anazon_studio",
+    "banbi_555",
+    "bijo_fela_hame",
+    "blackstar.",
+    "cika_29",
+    "cosa_supi",
+    "daigaku_real",
+    "DANDY55",
+    "dbxemv"
+  ],
+  "records": [
+    {
+      "slug": "__rose001",
+      "name": "ロゼ -ROSÉ - 🥀",
+      "profileUrl": "https://myfans.jp/__rose001",
+      "observedAt": "2026-12-16T09:35:18.364Z",
+      "status": "ACQUIRED_COMPLETE",
+      "evidence": {
+        "pathname": "/__rose001",
+        "title": "ロゼ -ROSÉ - 🥀さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 1,
+        "coverCandidateCount": 1,
+        "missingRoles": []
+      },
+      "avatar": {
+        "role": "avatar",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/a6635519-9ec6-43ab-a4f2-cc207b979947/image20251216-1-8xd54i.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/__rose001-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 6756,
+        "sha256": "69cb9ec0c7cea8c954af8f3d27799581a4ca5ad8c36c84c67e8c7975eeae335c",
+        "repositoryPath": "public/images/myfans/creators/__rose001-avatar.webp"
+      },
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/4003ce95-fab1-46de-a2b7-995d8fdcc96c/IMG_3549.JPG",
+        "mimeType": "image/jpeg",
+        "src": "/images/myfans/creators/__rose001-cover.jpg",
+        "width": 2027,
+        "height": 1336,
+        "bytes": 449875,
+        "sha256": "f58923595cb8eb42fca534532267564c2f51437727e35999ee3f030602f41c59",
+        "repositoryPath": "public/images/myfans/creators/__rose001-cover.jpg"
+      }
+    },
+    {
+      "slug": "_kouta_kouta_",
+      "name": "甲太20cm",
+      "profileUrl": "https://myfans.jp/_kouta_kouta_",
+      "observedAt": "2026-12-16T09:35:35.261Z",
+      "status": "ACQUIRED_COMPLETE",
+      "evidence": {
+        "pathname": "/_kouta_kouta_",
+        "title": "甲太20cmさんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 1,
+        "coverCandidateCount": 1,
+        "missingRoles": []
+      },
+      "avatar": {
+        "role": "avatar",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/f282ee43-4421-4822-9123-fea9a8122a6d/image20260530-1-7lye7p.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/_kouta_kouta_-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 7404,
+        "sha256": "663216292a93f34848c9e16113af9ec93313ab1dadfe19c5859cc564ae6cae25",
+        "repositoryPath": "public/images/myfans/creators/_kouta_kouta_-avatar.webp"
+      },
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/0881c158-4ab8-42eb-9e57-573c74bf231f/image20260619-1-cu7xei.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/_kouta_kouta_-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 40278,
+        "sha256": "d06dc997148ebda171ecf4c8e0f5caf5038a9734f748105211c0202c993b082c",
+        "repositoryPath": "public/images/myfans/creators/_kouta_kouta_-cover.webp"
+      }
+    },
+    {
+      "slug": "_sena",
+      "name": "せな 大学生の備忘録",
+      "profileUrl": "https://myfans.jp/_sena",
+      "observedAt": "2026-12-16T09:35:39.538Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/_sena",
+        "title": "せな 大学生の備忘録さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/cc7040ff-6039-46e5-82c4-00dc3b3dc4b8/image20250730-1-3brvfm.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/_sena-cover.webp",
+        "width": 1500,
+        "height": 844,
+        "bytes": 27830,
+        "sha256": "6de97afcac5cdafe33ffcbea22c63de8212f6f5387aa326f4c56de99f6b05320",
+        "repositoryPath": "public/images/myfans/creators/_sena-cover.webp"
+      }
+    },
+    {
+      "slug": "_yui__ura",
+      "name": "ゆいちゃ@お尻も使えるJD🍑",
+      "profileUrl": "https://myfans.jp/_yui__ura",
+      "observedAt": "2026-12-16T09:35:43.780Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/_yui__ura",
+        "title": "ゆいちゃ@お尻も使えるJD🍑さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/fdfa99dd-a84f-49df-94c0-15b66ed9ed58/IMG_4903.jpeg",
+        "mimeType": "image/jpeg",
+        "src": "/images/myfans/creators/_yui__ura-cover.jpg",
+        "width": 1705,
+        "height": 962,
+        "bytes": 236524,
+        "sha256": "aa8c5186c0d910e864640e8cf3e1ccb62038ce4162af0c6f41d14963b777d52c",
+        "repositoryPath": "public/images/myfans/creators/_yui__ura-cover.jpg"
+      }
+    },
+    {
+      "slug": "7d675e",
+      "name": "のの（NOは言わない）",
+      "profileUrl": "https://myfans.jp/7d675e",
+      "observedAt": "2026-12-16T09:35:48.037Z",
+      "status": "ACQUIRED_COMPLETE",
+      "evidence": {
+        "pathname": "/7d675e",
+        "title": "のの（NOは言わない）さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 1,
+        "coverCandidateCount": 1,
+        "missingRoles": []
+      },
+      "avatar": {
+        "role": "avatar",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/15a32f9f-e854-495e-978f-5d9f8fbd0c50/image20251005-1-8012k1.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/7d675e-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 33374,
+        "sha256": "d825a214010f3fff225b41420693133a2678f64041058ed1225a96829814b584",
+        "repositoryPath": "public/images/myfans/creators/7d675e-avatar.webp"
+      },
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/714a6e48-ea40-4b57-9937-91902703afa2/image20260721-1-oobcej.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/7d675e-cover.webp",
+        "width": 1500,
+        "height": 817,
+        "bytes": 46252,
+        "sha256": "4b4ef5eb0c3dbfbf42de8c73e686dd9e3c1728c5bef40cde1330c32aa04f2dba",
+        "repositoryPath": "public/images/myfans/creators/7d675e-cover.webp"
+      }
+    },
+    {
+      "slug": "a53fdk",
+      "name": "ハメキン",
+      "profileUrl": "https://myfans.jp/a53fdk",
+      "observedAt": "2026-12-16T09:35:50.385Z",
+      "status": "ACQUIRED_COMPLETE",
+      "evidence": {
+        "pathname": "/a53fdk",
+        "title": "ハメキンさんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 1,
+        "coverCandidateCount": 1,
+        "missingRoles": []
+      },
+      "avatar": {
+        "role": "avatar",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/b52e6b1e-f883-4f37-b2c9-c45a111623cd/image20260124-1-9h3zqf.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/a53fdk-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 25576,
+        "sha256": "d3567d55b8453948ab3f46eae689f5070b6f555affa33b42ec215f03a02fe819",
+        "repositoryPath": "public/images/myfans/creators/a53fdk-avatar.webp"
+      },
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/bb521c7a-a0ba-486a-9a0e-86d7a3a8def2/image20260613-1-x50csm.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/a53fdk-cover.webp",
+        "width": 1200,
+        "height": 680,
+        "bytes": 23918,
+        "sha256": "bbb07c56fedb51ec4441b61058bb46197188dae5d8dd9f2a2e7a4b93372702ad",
+        "repositoryPath": "public/images/myfans/creators/a53fdk-cover.webp"
+      }
+    },
+    {
+      "slug": "aaaabbbccc",
+      "name": "神楽くん",
+      "profileUrl": "https://myfans.jp/aaaabbbccc",
+      "observedAt": "2026-12-16T09:35:52.609Z",
+      "status": "NO_CREATOR_IMAGES",
+      "evidence": {
+        "pathname": "/aaaabbbccc",
+        "title": "神楽くんさんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 0,
+        "missingRoles": [
+          "avatar",
+          "cover"
+        ]
+      },
+      "avatar": null,
+      "cover": null
+    },
+    {
+      "slug": "adult_circle",
+      "name": "ヤリサーの日常 🎉乱交年間1位セール🎉",
+      "profileUrl": "https://myfans.jp/adult_circle",
+      "observedAt": "2026-12-16T09:35:56.652Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/adult_circle",
+        "title": "ヤリサーの日常 🎉乱交年間1位セール🎉さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/e4e00ff2-4029-45e0-8281-1d847bab2f87/image20260824-1-zb0p7a.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/adult_circle-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 16974,
+        "sha256": "11f1882c5c2281b0ee3947304413938149b383ca2f2ac0364ee4e8e5549813d5",
+        "repositoryPath": "public/images/myfans/creators/adult_circle-cover.webp"
+      }
+    },
+    {
+      "slug": "akito.uraaka2",
+      "name": "あきと🐳裏垢男子",
+      "profileUrl": "https://myfans.jp/akito.uraaka2",
+      "observedAt": "2026-12-16T09:36:00.906Z",
+      "status": "NO_CREATOR_IMAGES",
+      "evidence": {
+        "pathname": "/akito.uraaka2",
+        "title": "あきと🐳裏垢男子さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 0,
+        "missingRoles": [
+          "avatar",
+          "cover"
+        ]
+      },
+      "avatar": null,
+      "cover": null
+    },
+    {
+      "slug": "alain",
+      "name": "アラン",
+      "profileUrl": "https://myfans.jp/alain",
+      "observedAt": "2026-12-16T09:36:05.146Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/alain",
+        "title": "アランさんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/0af3b48c-7c14-458f-af13-50139e943b4d/IMG_6792.jpeg",
+        "mimeType": "image/jpeg",
+        "src": "/images/myfans/creators/alain-cover.jpg",
+        "width": 458,
+        "height": 258,
+        "bytes": 54963,
+        "sha256": "e0fcd3327d2ef21c68bc1ed610c6992c1f51f4a26675503fa4de957ba906abc9",
+        "repositoryPath": "public/images/myfans/creators/alain-cover.jpg"
+      }
+    },
+    {
+      "slug": "alice_anananan",
+      "name": "ありす🌹💜",
+      "profileUrl": "https://myfans.jp/alice_anananan",
+      "observedAt": "2026-12-16T09:36:09.431Z",
+      "status": "ACQUIRED_COMPLETE",
+      "evidence": {
+        "pathname": "/alice_anananan",
+        "title": "ありす🌹💜さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 1,
+        "coverCandidateCount": 1,
+        "missingRoles": []
+      },
+      "avatar": {
+        "role": "avatar",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/7c38e422-5ade-4fe0-bab2-9917d9b816c3/image20260716-1-y0lr2x.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/alice_anananan-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 10606,
+        "sha256": "a9d0c816c2fdc1555caad347afb8926489e81870048dfc781da501c45c5a7882",
+        "repositoryPath": "public/images/myfans/creators/alice_anananan-avatar.webp"
+      },
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/3399cc4b-013a-4120-9fb0-c7448a874475/image20260715-1-28r1p0.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/alice_anananan-cover.webp",
+        "width": 1500,
+        "height": 600,
+        "bytes": 56498,
+        "sha256": "13a0332069ae97871af9bd3fea92e315328fa6d0552e138902efcdd391c53979",
+        "repositoryPath": "public/images/myfans/creators/alice_anananan-cover.webp"
+      }
+    },
+    {
+      "slug": "anazon_studio",
+      "name": "アナルAVはアナゾン🍑",
+      "profileUrl": "https://myfans.jp/anazon_studio",
+      "observedAt": "2026-12-16T09:36:12.116Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/anazon_studio",
+        "title": "アナルAVはアナゾン🍑さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/81d1360d-da56-4acc-a62b-b05394b605b5/IMG_5115.jpeg",
+        "mimeType": "image/jpeg",
+        "src": "/images/myfans/creators/anazon_studio-cover.jpg",
+        "width": 1184,
+        "height": 1184,
+        "bytes": 140822,
+        "sha256": "1e56d705476bb109ceff330833ccfa44dea265a5bce4a25313321abec2b2a655",
+        "repositoryPath": "public/images/myfans/creators/anazon_studio-cover.jpg"
+      }
+    },
+    {
+      "slug": "banbi_555",
+      "name": "ばんび🥺Tバック美女に複数で中出し🥺",
+      "profileUrl": "https://myfans.jp/banbi_555",
+      "observedAt": "2026-12-16T09:36:16.428Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/banbi_555",
+        "title": "ばんび🥺Tバック美女に複数で中出し🥺さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/f0bd2f82-3ffb-48c9-83bd-e963707aab4b/image20261007-1-8m3lsu.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/banbi_555-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 79436,
+        "sha256": "f45ef78d8c7f2e62159860634bec57382928754eb7566f482e1e4c14b2a5b8c5",
+        "repositoryPath": "public/images/myfans/creators/banbi_555-cover.webp"
+      }
+    },
+    {
+      "slug": "bijo_fela_hame",
+      "name": "美女フェラ(＋ハメ)日記",
+      "profileUrl": "https://myfans.jp/bijo_fela_hame",
+      "observedAt": "2026-12-16T09:36:20.764Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/bijo_fela_hame",
+        "title": "美女フェラ(＋ハメ)日記さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/668a5819-3dd0-4292-b5ff-0b053a8d1953/image20250923-1-g0v6oq.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/bijo_fela_hame-cover.webp",
+        "width": 1500,
+        "height": 501,
+        "bytes": 60306,
+        "sha256": "a8b4194e3aeddfd0c64def224f63949a72448604a447aabef38324270b33efa8",
+        "repositoryPath": "public/images/myfans/creators/bijo_fela_hame-cover.webp"
+      }
+    },
+    {
+      "slug": "blackstar.",
+      "name": "縦動画専門ハメ撮り師　女喰い⭐️",
+      "profileUrl": "https://myfans.jp/blackstar.",
+      "observedAt": "2026-12-16T09:36:23.749Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/blackstar.",
+        "title": "縦動画専門ハメ撮り師　女喰い⭐️さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/e4185b87-a909-4f5d-9c85-c90b7ca3a68b/IMG0000229.jpeg",
+        "mimeType": "image/jpeg",
+        "src": "/images/myfans/creators/blackstar.-cover.jpg",
+        "width": 4032,
+        "height": 3024,
+        "bytes": 12464933,
+        "sha256": "bfca597e2cdaab01841c5de1116493cbac57231a923afcf8c4aff012158147d3",
+        "repositoryPath": "public/images/myfans/creators/blackstar.-cover.jpg"
+      }
+    },
+    {
+      "slug": "cika_29",
+      "name": "ちかママ29歳☺️【旦那とレス解消動画公開中📹】",
+      "profileUrl": "https://myfans.jp/cika_29",
+      "observedAt": "2026-12-16T09:36:28.485Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/cika_29",
+        "title": "ちかママ29歳☺️【旦那とレス解消動画公開中📹】さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/1c572792-7c00-4c4d-89d0-574b795e6de8/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2024-09-04_0.09.32.png",
+        "mimeType": "image/png",
+        "src": "/images/myfans/creators/cika_29-cover.png",
+        "width": 981,
+        "height": 584,
+        "bytes": 618400,
+        "sha256": "32cee98eeb4cdb74dca02d2c182f7f0b24594f515384485fed25b39b8731aee8",
+        "repositoryPath": "public/images/myfans/creators/cika_29-cover.png"
+      }
+    },
+    {
+      "slug": "cosa_supi",
+      "name": "個撮魂【素人専門ハメ撮り】",
+      "profileUrl": "https://myfans.jp/cosa_supi",
+      "observedAt": "2026-12-16T09:36:32.701Z",
+      "status": "ACQUIRED_COMPLETE",
+      "evidence": {
+        "pathname": "/cosa_supi",
+        "title": "個撮魂【素人専門ハメ撮り】さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 1,
+        "coverCandidateCount": 1,
+        "missingRoles": []
+      },
+      "avatar": {
+        "role": "avatar",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/4266d520-be6b-445e-bc2e-ce833da0ad26/image20261022-1-cft9in.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/cosa_supi-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 14024,
+        "sha256": "fc36c09193112ea811810f46bf49234400d4de8d4ff9971fdc422ad7e12a1c88",
+        "repositoryPath": "public/images/myfans/creators/cosa_supi-avatar.webp"
+      },
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/837495f7-3328-457f-83c7-bdb06d2d96a2/image20260806-1-g5e3l7.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/cosa_supi-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 19634,
+        "sha256": "4fa82c835c4a107bd7a122c0a5d8edc5abd97f4f2837fa49f831784b1a3db552",
+        "repositoryPath": "public/images/myfans/creators/cosa_supi-cover.webp"
+      }
+    },
+    {
+      "slug": "daigaku_real",
+      "name": "大学生の日常",
+      "profileUrl": "https://myfans.jp/daigaku_real",
+      "observedAt": "2026-12-16T09:36:37.402Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/daigaku_real",
+        "title": "大学生の日常さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/25c92c2b-6967-4dad-8c46-9a5e2b278439/image20260118-1-yn52da.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/daigaku_real-cover.webp",
+        "width": 1500,
+        "height": 974,
+        "bytes": 55528,
+        "sha256": "88cce525e6d6b096b6feb865bb30e5da49541fb7fd69c6601db4997135811c46",
+        "repositoryPath": "public/images/myfans/creators/daigaku_real-cover.webp"
+      }
+    },
+    {
+      "slug": "DANDY55",
+      "name": "DANDY STYLE　\"エロは紳士のたしなみ”",
+      "profileUrl": "https://myfans.jp/DANDY55",
+      "observedAt": "2026-12-16T09:36:41.653Z",
+      "status": "ACQUIRED_PARTIAL",
+      "evidence": {
+        "pathname": "/DANDY55",
+        "title": "DANDY STYLE　\"エロは紳士のたしなみ”さんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 1,
+        "missingRoles": [
+          "avatar"
+        ]
+      },
+      "avatar": null,
+      "cover": {
+        "role": "cover",
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/9979f85a-72f7-436e-beb6-47853216a009/image20250513-1-hj7gqj.webp",
+        "mimeType": "image/webp",
+        "src": "/images/myfans/creators/DANDY55-cover.webp",
+        "width": 1500,
+        "height": 1500,
+        "bytes": 31448,
+        "sha256": "b20623e7adc91c7540ee966b29e4dabd50270b99faa18566390228d6517302b7",
+        "repositoryPath": "public/images/myfans/creators/DANDY55-cover.webp"
+      }
+    },
+    {
+      "slug": "dbxemv",
+      "name": "KEEP-OUT",
+      "profileUrl": "https://myfans.jp/dbxemv",
+      "observedAt": "2026-12-16T09:36:46.389Z",
+      "status": "NO_CREATOR_IMAGES",
+      "evidence": {
+        "pathname": "/dbxemv",
+        "title": "KEEP-OUTさんのエロ動画・アダルトビデオ（AV）TOP｜myfans",
+        "readyState": "complete",
+        "avatarCandidateCount": 0,
+        "coverCandidateCount": 0,
+        "missingRoles": [
+          "avatar",
+          "cover"
+        ]
+      },
+      "avatar": null,
+      "cover": null
+    }
+  ]
+}

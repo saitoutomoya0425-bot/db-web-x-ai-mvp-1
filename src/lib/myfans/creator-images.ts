@@ -12,10 +12,10 @@ export type MyFansCreatorImages = {
   slug: string;
   name: string;
   profileUrl: string;
-  affiliateCreatorUrl: string;
+  affiliateCreatorUrl?: string;
   syncedPostUuids: readonly string[];
-  avatar: MyFansCreatorImage;
-  cover: MyFansCreatorImage;
+  avatar?: MyFansCreatorImage;
+  cover?: MyFansCreatorImage;
 };
 
 export const reviewedMyFansCreatorImages: readonly MyFansCreatorImages[] = creatorImageCatalog.creators;
