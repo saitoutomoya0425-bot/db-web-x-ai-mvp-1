@@ -87,6 +87,20 @@ test("rejects an overwrite of an existing creator image", async (t) => {
   await assert.rejects(prepareImport(f.options), /EXISTING_CREATOR_IMAGE_CONFLICT/);
 });
 
+test("records an observed missing profile without importing an image", async (t) => {
+  const f = await fixture(t);
+  const record = f.manifest.records[0];
+  record.status = "NOT_FOUND";
+  record.reason = "PROFILE_PATHNAME_MISMATCH:/";
+  record.evidence.pathname = "/";
+  delete record.avatar;
+  await writeJson(f.manifestPath, f.manifest);
+  const plan = await prepareImport(f.options);
+  assert.equal(plan.summary.addedCreators, 0);
+  assert.equal(plan.summary.recordedImages, 0);
+  assert.equal(plan.summary.newImageFiles, 0);
+});
+
 test("detects source and catalog changes between validation and apply", async (t) => {
   const f = await fixture(t);
   const plan = await prepareImport(f.options);

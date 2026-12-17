@@ -63,9 +63,9 @@ function work(slug, name) {
   return { creatorProfileSlug: slug, creatorName: name };
 }
 
-test("29 creators bind 47 approved local files by exact official profile slug", async () => {
-  assert.equal(reviewedMyFansCreatorImages.length, 29);
-  assert.equal(new Set(reviewedMyFansCreatorImages.map((record) => record.slug)).size, 29);
+test("144 creators bind 275 approved local files by exact official profile slug", async () => {
+  assert.equal(reviewedMyFansCreatorImages.length, 144);
+  assert.equal(new Set(reviewedMyFansCreatorImages.map((record) => record.slug)).size, 144);
   const allPosts = new Set();
   const allSources = new Set();
 
@@ -88,11 +88,50 @@ test("29 creators bind 47 approved local files by exact official profile slug", 
     }
   }
 
-  assert.equal(allSources.size, 47);
+  assert.equal(allSources.size, 275);
   assert.equal(allPosts.size, 17);
   assert.deepEqual([...allPosts].sort(), reviewedMyFansThumbnails.map((record) => record.postId).sort());
   assert.equal(resolveMyFansCreatorImages("aoi_s"), null, "slug matching remains case-sensitive");
   assert.equal(resolveMyFansCreatorImages("unknown-creator"), null);
+});
+
+test("2026-12-17 remaining acquisition records all 118 targets without substituting missing images", async () => {
+  const manifestPaths = [1, 2, 3, 4, 5].map((number) =>
+    path.join(root, `docs/myfans-creator-images-remaining-20261217-batch0${number}.json`),
+  );
+  const manifests = await Promise.all(manifestPaths.map(async (file) => JSON.parse(await fs.readFile(file, "utf8"))));
+  const records = manifests.flatMap((manifest) => manifest.records);
+  assert.equal(records.length, 118);
+  assert.equal(new Set(records.map((record) => record.slug)).size, 118);
+  assert.equal(records.filter((record) => record.status === "ACQUIRED_COMPLETE").length, 113);
+  assert.equal(records.filter((record) => record.status === "ACQUIRED_PARTIAL").length, 2);
+  assert.equal(records.filter((record) => record.status === "NO_CREATOR_IMAGES").length, 2);
+  assert.equal(records.filter((record) => record.status === "NOT_FOUND").length, 1);
+  assert.equal(records.filter((record) => record.status === "NEEDS_REVIEW").length, 0);
+
+  for (const record of records) {
+    const acquired = Boolean(record.avatar || record.cover);
+    const mapped = resolveMyFansCreatorImages(record.slug);
+    if (!acquired) {
+      assert.equal(mapped, null, `${record.slug} retains the site fallback`);
+      assert.ok(record.reason);
+      continue;
+    }
+    assert.equal(record.evidence.pathname, `/${record.slug}`);
+    assert.equal(record.evidence.visibleHandle, `@${record.slug}`);
+    assert.ok(mapped, `${record.slug} has acquired creator artwork`);
+    for (const role of ["avatar", "cover"]) {
+      const image = record[role];
+      if (!image) continue;
+      const sourcePath = new URL(image.sourceUrl).pathname;
+      const expected = role === "avatar"
+        ? /^\/uploads\/(?:users\/images\/profile\/image|user\/avatar_image)\//
+        : /^\/uploads\/(?:users\/images\/header\/image|user\/banner_image)\//;
+      assert.match(sourcePath, expected);
+      assert.equal(image.uniqueCandidateCount, 1);
+      assert.equal(mapped?.[role]?.sha256, image.sha256);
+    }
+  }
 });
 
 test("2026-12-16 acquisition records exact profile identity, image role, and missing-role evidence", async () => {
@@ -118,7 +157,7 @@ test("2026-12-16 acquisition records exact profile identity, image role, and mis
     if (record.avatar || record.cover) {
       assert.ok(mapped, `${record.slug} has acquired creator artwork`);
     } else {
-      assert.equal(mapped, null, `${record.slug} retains the site fallback`);
+      assert.deepEqual(record.evidence.missingRoles, ["avatar", "cover"], `${record.slug} preserves the historical missing-image evidence`);
     }
     for (const role of ["avatar", "cover"]) {
       const image = record[role];

@@ -1,0 +1,790 @@
+{
+  "schemaVersion": "okazudb-myfans-creator-image-acquisition-v2",
+  "id": "myfans-creator-images-remaining-20261217-batch01",
+  "approvalRef": "user-approved-remaining-creator-images-production-20261217",
+  "targetSlugs": [
+    "aaaabbbccc",
+    "akito.uraaka2",
+    "dbxemv",
+    "emiri_natsukawa",
+    "ero_kaitori",
+    "fanzazz",
+    "fuka_mizuse",
+    "fwvz28j00",
+    "gwyhrz",
+    "hamayanchan",
+    "hemaire",
+    "himitsu__chan001",
+    "hitodumalife",
+    "hobby8706557502",
+    "hqulbf",
+    "ichinose0829",
+    "is25on",
+    "j_716",
+    "japan_taishi",
+    "jim_to_h",
+    "jukiya_erotame",
+    "kahonohokahokach",
+    "kaminote",
+    "kamiya0000",
+    "kaseifunoako"
+  ],
+  "records": [
+    {
+      "slug": "aaaabbbccc",
+      "name": "神楽くん",
+      "profileUrl": "https://myfans.jp/aaaabbbccc",
+      "evidence": {
+        "pathname": "/aaaabbbccc",
+        "visibleHandle": "@aaaabbbccc",
+        "observedAt": "2026-12-17T16:21:00.399Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/36a16348-01cc-4bc0-844f-c909cbc1bf7a/image20250802-1-9e7u46.webp",
+        "fileName": "aaaabbbccc-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 14394,
+        "sha256": "9397433a009b31148ba4072dff5113e8e9ebbef94d44da9b6b5d5c4cbf88c1ea"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/9b26ea88-72c2-416a-9612-71c40dd3652b/image20250802-1-g6pswl.webp",
+        "fileName": "aaaabbbccc-cover.webp",
+        "width": 688,
+        "height": 459,
+        "bytes": 4384,
+        "sha256": "f80d2278e9ecc415188eb0c6bcc990ed13bccff7b8edfa578d2bf24f5b5e0962"
+      }
+    },
+    {
+      "slug": "akito.uraaka2",
+      "name": "あきと🐳裏垢男子",
+      "profileUrl": "https://myfans.jp/akito.uraaka2",
+      "evidence": {
+        "pathname": "/akito.uraaka2",
+        "visibleHandle": "@akito.uraaka2",
+        "observedAt": "2026-12-17T16:21:05.932Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/403e2527-36da-43fa-8aa8-97418dad3faa/IMG_2792.png",
+        "fileName": "akito.uraaka2-avatar.png",
+        "width": 500,
+        "height": 500,
+        "bytes": 139644,
+        "sha256": "2a24475437332bb0f459b83fbeb2508a9a1ba3dfec5ec35da66ea7e0914c4929"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/403e2527-36da-43fa-8aa8-97418dad3faa/FotoJet__1_.jpg",
+        "fileName": "akito.uraaka2-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 1132168,
+        "sha256": "8fe64fd76f615eff3a39477b23398e40024bdf358faf448541da889dc44aaa54"
+      }
+    },
+    {
+      "slug": "dbxemv",
+      "name": "KEEP-OUT",
+      "profileUrl": "https://myfans.jp/dbxemv",
+      "evidence": {
+        "pathname": "/dbxemv",
+        "visibleHandle": "@dbxemv",
+        "observedAt": "2026-12-17T16:21:26.831Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/533ccde8-94ce-456e-a0c5-8de3d9c4987a/image20260413-1-7refrj.webp",
+        "fileName": "dbxemv-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 15096,
+        "sha256": "618029c218e8deaf1117ab15a2c15c47c10fe3fb9606f1213b4b51ee586e278d"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/f33908b7-7aaa-4917-ad81-4d958ddfb8f1/image20260413-1-sztxxz.webp",
+        "fileName": "dbxemv-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 59048,
+        "sha256": "2b385db8ca63b2d0920bf5f5fa0b09c93645c6ddf274ab30ab6eaa3b96b508de"
+      }
+    },
+    {
+      "slug": "emiri_natsukawa",
+      "name": "EMIRI",
+      "profileUrl": "https://myfans.jp/emiri_natsukawa",
+      "evidence": {
+        "pathname": "/emiri_natsukawa",
+        "visibleHandle": "@emiri_natsukawa",
+        "observedAt": "2026-12-17T16:21:36.187Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/cd155172-6a61-4714-82ac-986e0845e9c3/image20260225-1-5rn9d9.webp",
+        "fileName": "emiri_natsukawa-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 12228,
+        "sha256": "ec1c0390446d05e68a36bd7a86f7449ed9d392c60c3a3e665f3570ab2144547d"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/eda02946-c5e4-4657-b5a4-78199a8d773c/image20260225-1-uhgae1.webp",
+        "fileName": "emiri_natsukawa-cover.webp",
+        "width": 994,
+        "height": 801,
+        "bytes": 28260,
+        "sha256": "96e8a317931763e355802b635ca5b40b50711976b6e39b4676bfd61b716cc5fb"
+      }
+    },
+    {
+      "slug": "ero_kaitori",
+      "name": "ヱロ動画【買取】ってイイですか？",
+      "profileUrl": "https://myfans.jp/ero_kaitori",
+      "evidence": {
+        "pathname": "/ero_kaitori",
+        "visibleHandle": "@ero_kaitori",
+        "observedAt": "2026-12-17T16:22:00.375Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/0bd7ae13-ede4-455c-b3fa-9fe1af5392d9/image20260214-1-n3jgyc.webp",
+        "fileName": "ero_kaitori-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 10700,
+        "sha256": "09f03baf8997356f05abba67d26f6bb3b14b0d520aeb29f9f50f029ba796ba6d"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/050f27fd-b46b-4739-9fe7-be0fd6ff62d5/image20260214-1-nmg38z.webp",
+        "fileName": "ero_kaitori-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 31718,
+        "sha256": "43e6950d28a2b52265ad3b443ede6a94817753d8ba1a3e62a22794df53bfe9ad"
+      }
+    },
+    {
+      "slug": "fanzazz",
+      "name": "裏垢男子の日常👑myfansMVP受賞記念！全品15%OFFセール中👑",
+      "profileUrl": "https://myfans.jp/fanzazz",
+      "evidence": {
+        "pathname": "/fanzazz",
+        "visibleHandle": "@fanzazz",
+        "observedAt": "2026-12-17T16:22:04.210Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/74518d82-543c-4661-b675-71daa5070f37/image20261005-1-s61i1j.webp",
+        "fileName": "fanzazz-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 13336,
+        "sha256": "a0faf158ffdff2c528635c3eb03f7746192067b37992f40cff519daaa569feb2"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/b320b228-74b0-433b-add6-623f6a400b0c/image20250909-1-ky4x0t.webp",
+        "fileName": "fanzazz-cover.webp",
+        "width": 1119,
+        "height": 1500,
+        "bytes": 47458,
+        "sha256": "207212848d5df2084876e9f956cf6d703e6d7af3f7926a90943ba0b46ace43e5"
+      }
+    },
+    {
+      "slug": "fuka_mizuse",
+      "name": "水瀬ふうか",
+      "profileUrl": "https://myfans.jp/fuka_mizuse",
+      "evidence": {
+        "pathname": "/fuka_mizuse",
+        "visibleHandle": "@fuka_mizuse",
+        "observedAt": "2026-12-17T16:22:15.740Z"
+      },
+      "status": "NO_CREATOR_IMAGES",
+      "reason": "OFFICIAL_PROFILE_HAS_NO_CREATOR_AVATAR_OR_COVER"
+    },
+    {
+      "slug": "fwvz28j00",
+      "name": "便器ちゃん🚹🚺",
+      "profileUrl": "https://myfans.jp/fwvz28j00",
+      "evidence": {
+        "pathname": "/fwvz28j00",
+        "visibleHandle": "@fwvz28j00",
+        "observedAt": "2026-12-17T16:22:20.867Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/dc007df3-1c2b-4ce5-bf99-5f9b3728328c/image20260426-1-21nk37.webp",
+        "fileName": "fwvz28j00-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 18010,
+        "sha256": "813bd6056a7f182a8168434837d933b45f9214013530c365dd169fd5fa62c13e"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/0a767124-c670-4ac6-b5dd-ab145ee4ef2c/image20251021-1-lfpyzr.webp",
+        "fileName": "fwvz28j00-cover.webp",
+        "width": 1500,
+        "height": 1125,
+        "bytes": 90008,
+        "sha256": "67e8d2a6ae9f07a90ef9889ca72084ae533f00bc979b7b4a91e4e70f1159359e"
+      }
+    },
+    {
+      "slug": "gwyhrz",
+      "name": "しろうとを巨根で突く男",
+      "profileUrl": "https://myfans.jp/gwyhrz",
+      "evidence": {
+        "pathname": "/gwyhrz",
+        "visibleHandle": "@gwyhrz",
+        "observedAt": "2026-12-17T16:22:26.661Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/ba1c7eea-9752-4e94-aefa-9193f145f7e0/image20260801-1-xzopdl.webp",
+        "fileName": "gwyhrz-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 13644,
+        "sha256": "841f251274a77724ac9141932f3daea15d104ad712155f1290cb1d0b4d985b6d"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/14c5a152-1080-4ade-83da-d486b7b6db7e/image20250914-1-yynpoa.webp",
+        "fileName": "gwyhrz-cover.webp",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 28944,
+        "sha256": "63ffee87657a88285bcb7bb7a1389ab1cdc22c866e60e0922f06dd78397cc5d5"
+      }
+    },
+    {
+      "slug": "hamayanchan",
+      "name": "はまちゃん",
+      "profileUrl": "https://myfans.jp/hamayanchan",
+      "evidence": {
+        "pathname": "/hamayanchan",
+        "visibleHandle": "@hamayanchan",
+        "observedAt": "2026-12-17T16:22:32.180Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/70895224-418e-448e-889c-30f814a442a2/image20260909-1-vcgpx6.webp",
+        "fileName": "hamayanchan-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 13594,
+        "sha256": "0081e4d1bcb329e6897594b24e7944a1ce6efdc5ccf95ac2ec33857c2909286d"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/45b95fca-c4d7-479e-a0b3-2e069fe61ac1/image20260908-1-cm95p2.webp",
+        "fileName": "hamayanchan-cover.webp",
+        "width": 774,
+        "height": 570,
+        "bytes": 15078,
+        "sha256": "e7f398b11a98e7cf3edbffadf62d8f0c42e1fcb5f6f14e70913a816ff8d50469"
+      }
+    },
+    {
+      "slug": "hemaire",
+      "name": "福岡のクリハメ@うぶな地方女子とガチハメ撮り",
+      "profileUrl": "https://myfans.jp/hemaire",
+      "evidence": {
+        "pathname": "/hemaire",
+        "visibleHandle": "@hemaire",
+        "observedAt": "2026-12-17T16:53:20.878Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/1ee0af7b-d4e1-4e42-b3f7-e883cde93c5f/%E3%83%97%E3%83%AD%E3%83%95%E7%94%A82.jpg",
+        "fileName": "hemaire-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 65153,
+        "sha256": "7ff3b9640b0cd74e4bbefd4976ae4a85d617db4626be2698e6017b60542f8b7c"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/1ee0af7b-d4e1-4e42-b3f7-e883cde93c5f/m%E3%83%98%E3%83%83%E3%83%80%E3%83%BC%E6%94%B9.jpg",
+        "fileName": "hemaire-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 361253,
+        "sha256": "7bc0ea292c4f6e6464d9900b7a14e938ce6d79f78165046f1783e172637e682d"
+      }
+    },
+    {
+      "slug": "himitsu__chan001",
+      "name": "みずきお嬢様(姫宮みずき)",
+      "profileUrl": "https://myfans.jp/himitsu__chan001",
+      "evidence": {
+        "pathname": "/himitsu__chan001",
+        "visibleHandle": "@himitsu__chan001",
+        "observedAt": "2026-12-17T16:23:00.139Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/b445bec1-e3b9-4dd2-97eb-1deec7c22c9a/%E3%83%9E%E3%82%A4%E3%83%95%E3%82%A1%E3%83%B3%E3%82%B9%E3%82%99%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B32.png",
+        "fileName": "himitsu__chan001-avatar.png",
+        "width": 500,
+        "height": 500,
+        "bytes": 223798,
+        "sha256": "a85b7e6f20f9bf4dcc0dfc22b8ac5adec52ea7709903e38c8b64039cd66a959c"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/b445bec1-e3b9-4dd2-97eb-1deec7c22c9a/%E3%83%9E%E3%82%A4%E3%83%95%E3%82%A1%E3%83%B3%E3%82%B9%E3%82%99%E3%83%98%E3%83%83%E3%82%BF%E3%82%99%E3%83%BC.jpg",
+        "fileName": "himitsu__chan001-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 157313,
+        "sha256": "4d10ee903716ff21e4f9a78a2e0750d4ceddcc4240fd7cb061fe2f3f33d1f7e9"
+      }
+    },
+    {
+      "slug": "hitodumalife",
+      "name": "田舎主婦の日常🌸人妻サクラ🐲　素人夫婦/自宅/カーセックス/露出/妊活中出し",
+      "profileUrl": "https://myfans.jp/hitodumalife",
+      "evidence": {
+        "pathname": "/hitodumalife",
+        "visibleHandle": "@hitodumalife",
+        "observedAt": "2026-12-17T17:00:07.963Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/9ee82f50-ec59-4cdd-bec5-87a4d61f59d1/image20260402-1-kzhzob.webp",
+        "fileName": "hitodumalife-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 25884,
+        "sha256": "de9e88d73eb30fb2739b7256c98d67a7138585f0926f630b3d99f56309832728"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/9d3588b6-cdc5-4d77-991d-52e64dcbd81e/export_0(2).gif",
+        "fileName": "hitodumalife-cover.gif",
+        "width": 640,
+        "height": 360,
+        "bytes": 28599367,
+        "sha256": "7c5c4122199c620b39cbf2cc8b30c474bfa9b0eb013560d332e4b4f43642ad9d"
+      }
+    },
+    {
+      "slug": "hobby8706557502",
+      "name": "演技無しリアルWomen",
+      "profileUrl": "https://myfans.jp/hobby8706557502",
+      "evidence": {
+        "pathname": "/hobby8706557502",
+        "visibleHandle": "@hobby8706557502",
+        "observedAt": "2026-12-17T16:23:20.167Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/7d694e4a-4a97-4144-86bd-6f16bfa3537b/%E5%88%87%E9%A2%A8%E5%91%8227.jpg",
+        "fileName": "hobby8706557502-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 25836,
+        "sha256": "f7af5b94eb675d73621715a43b835df4adc0ebafe84fcd0aeacd2b3ff6fd19a4"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/7d694e4a-4a97-4144-86bd-6f16bfa3537b/_002.gif",
+        "fileName": "hobby8706557502-cover.gif",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 11395719,
+        "sha256": "4d36f768171cba898905f200bf38c3fea4e392f2dd4e49ec9df00a25e315ab1e"
+      }
+    },
+    {
+      "slug": "hqulbf",
+      "name": "渋谷くん",
+      "profileUrl": "https://myfans.jp/hqulbf",
+      "evidence": {
+        "pathname": "/hqulbf",
+        "visibleHandle": "@hqulbf",
+        "observedAt": "2026-12-17T16:23:26.488Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/af44feeb-069c-4051-bceb-802e8069e00e/image20260306-1-1jo4k6.webp",
+        "fileName": "hqulbf-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 22344,
+        "sha256": "861f225e2ac355f610030ef2403bb66ef961e8a4a6e70c4c4161fbdd02ac4210"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/f945193b-9d47-460e-ab5d-35a36d1cbc0a/image20260307-1-ersfht.webp",
+        "fileName": "hqulbf-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 23968,
+        "sha256": "1e35654ee017a5ddbb2774874d728d70ae22fb1f9e0dd546d3626d3512bdeac4"
+      }
+    },
+    {
+      "slug": "ichinose0829",
+      "name": "はずき",
+      "profileUrl": "https://myfans.jp/ichinose0829",
+      "evidence": {
+        "pathname": "/ichinose0829",
+        "visibleHandle": "@ichinose0829",
+        "observedAt": "2026-12-17T16:55:20.942Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/4ad6b484-52de-4427-bc01-84c7be863ba6/image20260522-1-xr88ml.webp",
+        "fileName": "ichinose0829-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 8802,
+        "sha256": "76d6ac1bfeb236bfe0b51bd0e260699b3435d224a1fd36931b757329c304ba35"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/89b3a962-031a-43d9-b8ea-6fa7e63df0ae/image20260820-1-84juyv.webp",
+        "fileName": "ichinose0829-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 51820,
+        "sha256": "69369da63f5353db653a9a0a05aada1711c6f49ce6c208e0f1803838f42dee3a"
+      }
+    },
+    {
+      "slug": "is25on",
+      "name": "HENTAI Apples",
+      "profileUrl": "https://myfans.jp/is25on",
+      "evidence": {
+        "pathname": "/is25on",
+        "visibleHandle": "@is25on",
+        "observedAt": "2026-12-17T16:23:42.803Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/255f4056-099a-4766-aa17-8674fa385062/image20250423-1-fu73ky.jpg",
+        "fileName": "is25on-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 91826,
+        "sha256": "23e03bf68ad0990560c41b2988b07e62c609e1d8605c1a81de0234473ab48d1a"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/11490784-cc76-4487-a2ec-b34af09db0b0/image20260308-1-xqbwpn.webp",
+        "fileName": "is25on-cover.webp",
+        "width": 1126,
+        "height": 770,
+        "bytes": 37738,
+        "sha256": "ee5e1c351a4bba96fc31f7ce456f7c83531d3f5467f54a64c7a593e68c7ca40a"
+      }
+    },
+    {
+      "slug": "j_716",
+      "name": "ジェイ※12月末で有料プラン終了",
+      "profileUrl": "https://myfans.jp/j_716",
+      "evidence": {
+        "pathname": "/j_716",
+        "visibleHandle": "@j_716",
+        "observedAt": "2026-12-17T16:55:25.919Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/6c4ca2ca-978b-44e2-a802-60967e57197f/image20260325-1-9tjffg.webp",
+        "fileName": "j_716-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 12938,
+        "sha256": "4e2d2983b778bad05c2f85097a386b019ffe8675d4c302add52f424c3b6e0612"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/4f5d10da-8833-4804-834e-54567f4bced6/image20260325-1-6mts0i.webp",
+        "fileName": "j_716-cover.webp",
+        "width": 1500,
+        "height": 1125,
+        "bytes": 105202,
+        "sha256": "6a40f0de53c1ebe1568f63d92700d0fd90cb7e467fe97851d99238d322bf07b1"
+      }
+    },
+    {
+      "slug": "japan_taishi",
+      "name": "大志-Taishi- AV男優の裏垢",
+      "profileUrl": "https://myfans.jp/japan_taishi",
+      "evidence": {
+        "pathname": "/japan_taishi",
+        "visibleHandle": "@japan_taishi",
+        "observedAt": "2026-12-17T16:24:14.663Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/92e9083b-63a7-4564-9a96-d273af18194b/image20260323-1-gtk044.webp",
+        "fileName": "japan_taishi-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 31570,
+        "sha256": "25a2cd9fe4f575e8e32643e683e495de74b359a7c88a8a0e10083b6146073595"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/b3841a15-93b4-4942-865c-de4f64b74585/image20260327-1-ve4raz.webp",
+        "fileName": "japan_taishi-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 57602,
+        "sha256": "b5498782e11ce5f651fbe5f22103ef7f932c423839b708700e0497654ea1ffe5"
+      }
+    },
+    {
+      "slug": "jim_to_h",
+      "name": "JIM-ジン-",
+      "profileUrl": "https://myfans.jp/jim_to_h",
+      "evidence": {
+        "pathname": "/jim_to_h",
+        "visibleHandle": "@jim_to_h",
+        "observedAt": "2026-12-17T16:55:30.737Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/983820af-3a24-478a-8e79-f479c44ae1c3/IMG_9311.jpeg",
+        "fileName": "jim_to_h-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 23700,
+        "sha256": "6ddecd42ce1831fd676c4b70824a7ed35ea9a258530fed1d1d609f8c9b4302f4"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/098b57c6-7f19-4346-b6bc-e40c7702963f/image20250827-1-zrv4zt.webp",
+        "fileName": "jim_to_h-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 99776,
+        "sha256": "51e066061d6aa653f37c7061fefe133dee91fe05d986d51febe162902b4bd9b7"
+      }
+    },
+    {
+      "slug": "jukiya_erotame",
+      "name": "ジュキヤ",
+      "profileUrl": "https://myfans.jp/jukiya_erotame",
+      "evidence": {
+        "pathname": "/jukiya_erotame",
+        "visibleHandle": "@jukiya_erotame",
+        "observedAt": "2026-12-17T16:55:36.202Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/6336e7a8-8609-476f-b099-62d6882d99be/image20250614-1-9wj9lu.webp",
+        "fileName": "jukiya_erotame-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 37666,
+        "sha256": "655869691d288f54281572354973d6b996cbcae56bffdb433010b50ff27a831e"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/f27b1173-e568-4d8c-9240-2f7e02f4fb9c/image20250614-1-99bxny.webp",
+        "fileName": "jukiya_erotame-cover.webp",
+        "width": 1500,
+        "height": 844,
+        "bytes": 133446,
+        "sha256": "c825393443cb34cbac80b306dda9f308bfa8fee6d7a5c4456495ff68868196d6"
+      }
+    },
+    {
+      "slug": "kahonohokahokach",
+      "name": "かほ♨️ほかほか",
+      "profileUrl": "https://myfans.jp/kahonohokahokach",
+      "evidence": {
+        "pathname": "/kahonohokahokach",
+        "visibleHandle": "@kahonohokahokach",
+        "observedAt": "2026-12-17T16:25:08.392Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/23862eb9-14d5-436a-99dd-8b75a3ff15b0/%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
+        "fileName": "kahonohokahokach-avatar.png",
+        "width": 500,
+        "height": 500,
+        "bytes": 413301,
+        "sha256": "ee9219a9d5cb3e62574428e5367722d564736d7c041303c83efe2f5dec265dc7"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/23862eb9-14d5-436a-99dd-8b75a3ff15b0/IMG_3845.jpeg",
+        "fileName": "kahonohokahokach-cover.jpg",
+        "width": 960,
+        "height": 638,
+        "bytes": 245095,
+        "sha256": "580f5cfce9e0d1dce59936c348e9a9d812dec7829f1688b445c5e6957287c94d"
+      }
+    },
+    {
+      "slug": "kaminote",
+      "name": "整体サロンかみのて",
+      "profileUrl": "https://myfans.jp/kaminote",
+      "evidence": {
+        "pathname": "/kaminote",
+        "visibleHandle": "@kaminote",
+        "observedAt": "2026-12-17T16:55:40.612Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/f63270e4-7191-453c-b9b5-2e4d96134f7f/6.jpg",
+        "fileName": "kaminote-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 43185,
+        "sha256": "ee66a59ffc41cc1f023cc647ed39a2cbf725666b1d3837174b86d7848a242a1d"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/f63270e4-7191-453c-b9b5-2e4d96134f7f/a.jpg",
+        "fileName": "kaminote-cover.jpg",
+        "width": 1267,
+        "height": 713,
+        "bytes": 140376,
+        "sha256": "4dacf4b15a8c4edab3307628c272842afb7162cd8bd847525b5b37fd5c24dca4"
+      }
+    },
+    {
+      "slug": "kamiya0000",
+      "name": "神谷Ｋ🩶年末特別割引中",
+      "profileUrl": "https://myfans.jp/kamiya0000",
+      "evidence": {
+        "pathname": "/kamiya0000",
+        "visibleHandle": "@kamiya0000",
+        "observedAt": "2026-12-17T16:25:36.227Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/a09673ea-000d-4a7d-ad38-d7661db05318/image20261129-1-gwkl89.webp",
+        "fileName": "kamiya0000-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 34362,
+        "sha256": "9a2d6182ef200b56c21f064613f6c2b7ecea22ddd708f7189c089060290a4ef8"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/fe48b470-0d21-46b9-9273-01d160e55d9e/image20261129-1-jiqtwi.webp",
+        "fileName": "kamiya0000-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 75546,
+        "sha256": "7ced142241f8a232dc259fe3716113086b57bbcc0d2ee83287e8cc1f5aa99e28"
+      }
+    },
+    {
+      "slug": "kaseifunoako",
+      "name": "家事代行サービス🛁🧽あこ",
+      "profileUrl": "https://myfans.jp/kaseifunoako",
+      "evidence": {
+        "pathname": "/kaseifunoako",
+        "visibleHandle": "@kaseifunoako",
+        "observedAt": "2026-12-17T16:25:41.256Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/d0d47b2d-3b4e-431f-8d6d-6a7d45ce8a4c/%E6%96%B0icon.jpg",
+        "fileName": "kaseifunoako-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 36742,
+        "sha256": "53d6f9c7d40e1d210788b402b1bd540aa17b9abc02c17e6446a06ba14db3ac63"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/e52a1e51-c016-4499-9cdf-82eddd5b8fb3/image20250409-1-dsh8pn.jpg",
+        "fileName": "kaseifunoako-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 204831,
+        "sha256": "9bb6890db86603c4f8abd123607b2a1a73f080f64237a6a77903f3880ff8fbfa"
+      }
+    }
+  ]
+}

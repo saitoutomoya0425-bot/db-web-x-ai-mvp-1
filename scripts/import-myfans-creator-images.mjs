@@ -11,6 +11,7 @@ const hash = (bytes) => crypto.createHash("sha256").update(bytes).digest("hex");
 const json = async (file) => JSON.parse(await fs.readFile(file, "utf8"));
 const roles = ["avatar", "cover"];
 const statuses = new Set(["ACQUIRED_COMPLETE", "ACQUIRED_PARTIAL", "NO_CREATOR_IMAGES", "NOT_FOUND", "NEEDS_REVIEW"]);
+const maxOriginalImageBytes = 100_000_000;
 
 // This importer is entirely offline. The collector must use a permitted browser
 // to observe the exact official profile and save the original image bytes.
@@ -47,7 +48,12 @@ export async function prepareImport({ root = defaultRoot, manifestPath, assetsDi
     assert.match(record.slug, /^[A-Za-z0-9_.-]+$/);
     assert.ok(statuses.has(record.status), "UNKNOWN_STATUS");
     assert.equal(record.profileUrl, `https://myfans.jp/${record.slug}`, "PROFILE_URL_MISMATCH");
-    assert.equal(record.evidence?.pathname, `/${record.slug}`, "PROFILE_IDENTITY_MISMATCH");
+    if (record.status === "NOT_FOUND") {
+      assert.match(record.evidence?.pathname ?? "", /^\//, "OBSERVED_PROFILE_PATH_REQUIRED");
+      assert.notEqual(record.evidence.pathname, `/${record.slug}`, "NOT_FOUND_PROFILE_STILL_PRESENT");
+    } else {
+      assert.equal(record.evidence?.pathname, `/${record.slug}`, "PROFILE_IDENTITY_MISMATCH");
+    }
     assert.ok(Number.isFinite(Date.parse(record.evidence?.observedAt)), "OBSERVATION_TIME_REQUIRED");
     const acquired = roles.filter((role) => record[role]);
     const expected = record.status === "ACQUIRED_COMPLETE" ? 2 : record.status === "ACQUIRED_PARTIAL" ? 1 : 0;
@@ -81,7 +87,7 @@ export async function prepareImport({ root = defaultRoot, manifestPath, assetsDi
       const sourceFile = path.join(assetsDir, item.fileName);
       assert.ok((await fs.lstat(sourceFile)).isFile(), "REGULAR_IMAGE_FILE_REQUIRED");
       const bytes = await fs.readFile(sourceFile);
-      assert.ok(bytes.length > 0 && bytes.length <= 20_000_000, "IMAGE_SIZE_OUT_OF_RANGE");
+      assert.ok(bytes.length > 0 && bytes.length <= maxOriginalImageBytes, "IMAGE_SIZE_OUT_OF_RANGE");
       assert.equal(bytes.length, item.bytes, "IMAGE_BYTE_COUNT_MISMATCH");
       assert.equal(hash(bytes), item.sha256, "IMAGE_HASH_MISMATCH");
       const decoder = sharp(bytes, { failOn: "error", limitInputPixels: 40_000_000 });

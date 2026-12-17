@@ -1,0 +1,585 @@
+{
+  "schemaVersion": "okazudb-myfans-creator-image-acquisition-v2",
+  "id": "myfans-creator-images-remaining-20261217-batch05",
+  "approvalRef": "user-approved-remaining-creator-images-production-20261217",
+  "targetSlugs": [
+    "tsugikimi",
+    "tuki_1154",
+    "u9l97s",
+    "ura_daigaku",
+    "URA_shibe",
+    "User_not_found",
+    "w7ppgs",
+    "Xclear",
+    "xxxpushers",
+    "yamanouchi_suzu",
+    "Yamato.369",
+    "yami_kenshin_center",
+    "ydnylk",
+    "yolsama_ura",
+    "yurin_gomen",
+    "yuriyuri020202U",
+    "yusaaya1108t",
+    "yutty"
+  ],
+  "records": [
+    {
+      "slug": "tsugikimi",
+      "name": "ツギキミ",
+      "profileUrl": "https://myfans.jp/tsugikimi",
+      "evidence": {
+        "pathname": "/tsugikimi",
+        "visibleHandle": "@tsugikimi",
+        "observedAt": "2026-12-17T16:58:15.767Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/d7d1f70e-df94-4c62-8022-2b12010842ed/image20260504-1-hy39os.webp",
+        "fileName": "tsugikimi-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 13732,
+        "sha256": "48c369dcf9d2acd0440c100c7146d2d7307b0329121a64f3ead23c6695908c44"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/fb51f354-55e3-40f7-a486-1f5b00a5056f/image20261107-1-oa4m7a.webp",
+        "fileName": "tsugikimi-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 66844,
+        "sha256": "6f3ccb8e6ff4387011190435aa33edcc75e91d43477539454c2f49645a2e5ce1"
+      }
+    },
+    {
+      "slug": "tuki_1154",
+      "name": "つき【下品交尾】",
+      "profileUrl": "https://myfans.jp/tuki_1154",
+      "evidence": {
+        "pathname": "/tuki_1154",
+        "visibleHandle": "@tuki_1154",
+        "observedAt": "2026-12-17T16:44:15.794Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/de97a908-02eb-4672-a4bf-f2f9ce88bb7c/7DCB247C-F8DB-4581-9455-28EB53B93E7D.jpeg",
+        "fileName": "tuki_1154-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 28006,
+        "sha256": "e83b625ceedfc4c6b414f28e687f05efb024c469653120f323cab81093cd3584"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/4b800308-ae52-4f77-a4ee-0af428b571ed/image20250718-1-kcpf8c.webp",
+        "fileName": "tuki_1154-cover.webp",
+        "width": 1500,
+        "height": 844,
+        "bytes": 52514,
+        "sha256": "164e6310ade3fc97746c667ddea7aa66202595ffe337360acea0bf041e5fd920"
+      }
+    },
+    {
+      "slug": "u9l97s",
+      "name": "人妻ゆきな",
+      "profileUrl": "https://myfans.jp/u9l97s",
+      "evidence": {
+        "pathname": "/u9l97s",
+        "visibleHandle": "@u9l97s",
+        "observedAt": "2026-12-17T16:44:20.813Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/22ec9659-974b-4e6d-8346-db7a93041d64/image20260901-1-q1vjsp.webp",
+        "fileName": "u9l97s-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 42408,
+        "sha256": "ce7997f6353989eaa5b276a13bb3c1c2de4a78fd9a0260a96adffb709b2a3c5c"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/69d9abfe-5146-46cd-99ac-9ebfc5692e80/image20261126-1-6m3mx5.webp",
+        "fileName": "u9l97s-cover.webp",
+        "width": 1179,
+        "height": 1405,
+        "bytes": 45774,
+        "sha256": "4baaf063e02939d8dc442e87e3d2763e2ac08813bd6de6f97d40106ebbfa92dd"
+      }
+    },
+    {
+      "slug": "ura_daigaku",
+      "name": "大学生の【裏】日常",
+      "profileUrl": "https://myfans.jp/ura_daigaku",
+      "evidence": {
+        "pathname": "/ura_daigaku",
+        "visibleHandle": "@ura_daigaku",
+        "observedAt": "2026-12-17T16:58:20.719Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/8b9eef4e-39df-4031-bfa4-3e1ec52dda48/image20260418-1-bbashk.webp",
+        "fileName": "ura_daigaku-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 1326,
+        "sha256": "f3ba808d09f353b63a420c6243ab6010ff84dee129b3c91a28983c055886a7d9"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/2d5a57bd-3ed6-4f4b-a4be-27c6953c5f7a/image20260419-1-8gx9sx.webp",
+        "fileName": "ura_daigaku-cover.webp",
+        "width": 692,
+        "height": 1500,
+        "bytes": 3626,
+        "sha256": "9a5bdad15702cae556ad2e8c8990609d2026853f716e27bd8cba3f6397a35f9f"
+      }
+    },
+    {
+      "slug": "URA_shibe",
+      "name": "裏しべ長者",
+      "profileUrl": "https://myfans.jp/URA_shibe",
+      "evidence": {
+        "pathname": "/URA_shibe",
+        "visibleHandle": "@URA_shibe",
+        "observedAt": "2026-12-17T16:44:36.676Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/34c0ff4c-8101-4cdc-a1c2-8e6fca908238/image20251225-1-ha1zq3.webp",
+        "fileName": "URA_shibe-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 12444,
+        "sha256": "fa9e9a40511d314e49688a9a51096a4a4aa653a45c18369e49bcb0959c72b18c"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/1c612767-f5ff-477a-a36c-0d149099d6ed/image20260107-1-nm9zew.webp",
+        "fileName": "URA_shibe-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 21666,
+        "sha256": "80fb0e2bad8c7de089ed9478fc1da4c08ceb770dc6ef57b48a9ea8d1eaa9f968"
+      }
+    },
+    {
+      "slug": "User_not_found",
+      "name": "ー匿名希望ー",
+      "profileUrl": "https://myfans.jp/User_not_found",
+      "evidence": {
+        "pathname": "/User_not_found",
+        "visibleHandle": "@User_not_found",
+        "observedAt": "2026-12-17T16:44:46.945Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/7a87b950-9a39-451f-b76d-9a98d88c0a1a/image20260711-1-kr0mil.webp",
+        "fileName": "User_not_found-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 534,
+        "sha256": "e63796b3272b530363bb0cb16f56dc7b6c96935496d1bfa93678704a003eecb5"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/d89b067f-cdb3-41e9-9484-83ec73710c0c/image20260711-1-8lue0k.webp",
+        "fileName": "User_not_found-cover.webp",
+        "width": 415,
+        "height": 738,
+        "bytes": 618,
+        "sha256": "82f25819e6c5eb78651aa1a362eaeb02db2bbcb3d5ceaae0ba1afa9b6f3f273f"
+      }
+    },
+    {
+      "slug": "w7ppgs",
+      "name": "ヘブチャン©︎🪽〜Heaven Channel by busty beauties〜",
+      "profileUrl": "https://myfans.jp/w7ppgs",
+      "evidence": {
+        "pathname": "/w7ppgs",
+        "visibleHandle": "@w7ppgs",
+        "observedAt": "2026-12-17T16:45:00.182Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/7c7f4f3f-d214-432b-848e-42d0f8f9d72f/IMG_6063_Original.jpeg",
+        "fileName": "w7ppgs-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 29227,
+        "sha256": "a62d73c6307964293cfc1dc49df0d6f8fc967d5d8281325ff06be31ec26339ce"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/d33f8b92-1e8f-43c0-95f4-d396c05b4576/image20250415-1-wt5t9v.jpg",
+        "fileName": "w7ppgs-cover.jpg",
+        "width": 1500,
+        "height": 876,
+        "bytes": 183900,
+        "sha256": "784b0f0eddb602d1743f26763473ec1ec1d28eeb2a855dd3657a9e91a4a4da39"
+      }
+    },
+    {
+      "slug": "Xclear",
+      "name": "Xclear【脱毛サロン エクスクリア】",
+      "profileUrl": "https://myfans.jp/Xclear",
+      "evidence": {
+        "pathname": "/Xclear",
+        "visibleHandle": "@Xclear",
+        "observedAt": "2026-12-17T16:45:26.457Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/ec9401d4-a642-4e32-98a3-9b36dcc909df/%E4%B8%B8_%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC.png",
+        "fileName": "Xclear-avatar.png",
+        "width": 500,
+        "height": 500,
+        "bytes": 47370,
+        "sha256": "0e313e85121f5d85a5965f5ba14604c2f657f7bef163f6bbc26740e345d099ab"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/ec9401d4-a642-4e32-98a3-9b36dcc909df/hp%E8%84%B1%E6%AF%9B.jpg",
+        "fileName": "Xclear-cover.jpg",
+        "width": 2048,
+        "height": 1152,
+        "bytes": 634028,
+        "sha256": "18295bddd69bbe34e196242de0129636f051036de467a38a6eeb1363457ce2e6"
+      }
+    },
+    {
+      "slug": "xxxpushers",
+      "name": "プッシャーズ",
+      "profileUrl": "https://myfans.jp/xxxpushers",
+      "evidence": {
+        "pathname": "/xxxpushers",
+        "visibleHandle": "@xxxpushers",
+        "observedAt": "2026-12-17T16:45:36.881Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/639e543c-c2c7-44c0-8457-b92b531838d9/00.jpg",
+        "fileName": "xxxpushers-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 98367,
+        "sha256": "b2bf82f7b16c9331448edece00d34a3f340567d94f898e08e6f239dd298679b1"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/3247a436-0699-483a-9170-0c9f5d0c4776/image20260426-1-cdqmwh.webp",
+        "fileName": "xxxpushers-cover.webp",
+        "width": 1500,
+        "height": 755,
+        "bytes": 47498,
+        "sha256": "b039fb8212d6b077ad9ed6e2ec42e590ee0113bc3de43bb41de6b4878a6d2660"
+      }
+    },
+    {
+      "slug": "yamanouchi_suzu",
+      "name": "スズ",
+      "profileUrl": "https://myfans.jp/yamanouchi_suzu",
+      "evidence": {
+        "pathname": "/yamanouchi_suzu",
+        "visibleHandle": "@yamanouchi_suzu",
+        "observedAt": "2026-12-17T16:45:44.026Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/16ee3ca2-3b73-4524-b697-e942c7dafa3c/image20250412-1-e5xanz.jpg",
+        "fileName": "yamanouchi_suzu-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 61038,
+        "sha256": "0376e179f18d6f8ed0edf3ebf9494b0d46d77fdd46290b534d62d8b7cc560412"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/7f69080b-9de5-465f-bb14-1f04677f6a52/image20250422-1-quyvlt.jpg",
+        "fileName": "yamanouchi_suzu-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 122216,
+        "sha256": "c7b5b7303af3aeefb865ab8e4eb7246c9328286a4330579c540b6190f4b935b1"
+      }
+    },
+    {
+      "slug": "Yamato.369",
+      "name": "ヤリちん副業FUCKER",
+      "profileUrl": "https://myfans.jp/Yamato.369",
+      "evidence": {
+        "pathname": "/Yamato.369",
+        "visibleHandle": "@Yamato.369",
+        "observedAt": "2026-12-17T16:58:47.214Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/ea2a5a08-b42a-4990-b943-ac2b43f3081a/IMG_6218.jpeg",
+        "fileName": "Yamato.369-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 46070,
+        "sha256": "e1b3e42bd6ec9180dc9ef060936aa446a1b9b29e11c8076c0890c7a9f769d288"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/ea2a5a08-b42a-4990-b943-ac2b43f3081a/IMG_6224.jpeg",
+        "fileName": "Yamato.369-cover.jpg",
+        "width": 2400,
+        "height": 2400,
+        "bytes": 473132,
+        "sha256": "bfa2dbf537dfaa0fc9a0b4b42732a959cba8b49cfafca6105f219711494e6db0"
+      }
+    },
+    {
+      "slug": "yami_kenshin_center",
+      "name": "闇検診センター",
+      "profileUrl": "https://myfans.jp/yami_kenshin_center",
+      "evidence": {
+        "pathname": "/yami_kenshin_center",
+        "visibleHandle": "@yami_kenshin_center",
+        "observedAt": "2026-12-17T16:46:27.203Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/383d6f94-241c-42c7-bbb5-c2be8b49be01/%E9%97%87%E6%A4%9C%E8%A8%BA_%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3_1.png",
+        "fileName": "yami_kenshin_center-avatar.png",
+        "width": 500,
+        "height": 500,
+        "bytes": 153297,
+        "sha256": "01047a518d353dc8042750c6e14bbeaf7aafe5c3e27254858ae6d4605e54dd2f"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/383d6f94-241c-42c7-bbb5-c2be8b49be01/250210_%E9%97%87%E6%A4%9C%E8%A8%BA_%E3%83%90%E3%83%8A%E3%83%BC%E3%83%A2%E3%82%B6.jpg",
+        "fileName": "yami_kenshin_center-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 247288,
+        "sha256": "d81f396c22d63eaeff04549c722b83c71cb382c0d954d3c96d173abcd81a91fc"
+      }
+    },
+    {
+      "slug": "ydnylk",
+      "name": "ジム@男優くん",
+      "profileUrl": "https://myfans.jp/ydnylk",
+      "evidence": {
+        "pathname": "/ydnylk",
+        "visibleHandle": "@ydnylk",
+        "observedAt": "2026-12-17T16:58:54.227Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/b3988804-3a06-4064-b90b-b8ab07da8831/436BD3ED-B0CB-45E6-ABA1-1CE888F6042D.jpeg",
+        "fileName": "ydnylk-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 33011,
+        "sha256": "4e116150c58d212adda77e67bf5f701fea8334a47ba9cc04ae9c15bb35d57a28"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/b3988804-3a06-4064-b90b-b8ab07da8831/20240330010723.gif",
+        "fileName": "ydnylk-cover.gif",
+        "width": 568,
+        "height": 320,
+        "bytes": 9326482,
+        "sha256": "ae86a39de98c4ad9de658d62a0ee607207298347d787b380b9cfd61a21235440"
+      }
+    },
+    {
+      "slug": "yolsama_ura",
+      "name": "Yoru(ﾖﾙ)",
+      "profileUrl": "https://myfans.jp/yolsama_ura",
+      "evidence": {
+        "pathname": "/yolsama_ura",
+        "visibleHandle": "@yolsama_ura",
+        "observedAt": "2026-12-17T16:46:58.964Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/fce6d0f6-18a8-49ee-a06c-a9bea7ec7a3e/image20261019-1-br5p2y.webp",
+        "fileName": "yolsama_ura-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 6668,
+        "sha256": "3137c9d7f211716a3f5cc16ae0af3d38dfb66de74116a6de95fa9a448ce1d21a"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/e4382507-0882-4bd9-8ef0-2752b4da2cc1/image20261019-1-e942v7.webp",
+        "fileName": "yolsama_ura-cover.webp",
+        "width": 1500,
+        "height": 788,
+        "bytes": 29418,
+        "sha256": "39d50af811047fc8f5bf61c9cebac0cdd21074bab7c99a3c9625f47eb3d0c4cd"
+      }
+    },
+    {
+      "slug": "yurin_gomen",
+      "name": "💗ゆりんのちいさくてごめんなさい❣️",
+      "profileUrl": "https://myfans.jp/yurin_gomen",
+      "evidence": {
+        "pathname": "/yurin_gomen",
+        "visibleHandle": "@yurin_gomen",
+        "observedAt": "2026-12-17T16:58:59.946Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/f445fd99-49f4-4fe8-8855-ac2a6ce38dd8/image20260104-1-d2z7h6.webp",
+        "fileName": "yurin_gomen-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 21548,
+        "sha256": "e929b3e9e3e62b912d39761d9385607347fef2529133236688f1e70faa70bf98"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/722350a0-e547-4e4e-81d1-2137ffc82c8f/image20260104-1-k10t33.webp",
+        "fileName": "yurin_gomen-cover.webp",
+        "width": 1500,
+        "height": 750,
+        "bytes": 115322,
+        "sha256": "a0eda5abed0ea6df7b4c4a3f6b05a781a902e7757faae10596a1df81ed8da744"
+      }
+    },
+    {
+      "slug": "yuriyuri020202U",
+      "name": "ユーリ",
+      "profileUrl": "https://myfans.jp/yuriyuri020202U",
+      "evidence": {
+        "pathname": "/yuriyuri020202U",
+        "visibleHandle": "@yuriyuri020202U",
+        "observedAt": "2026-12-17T16:47:58.905Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/profile/image/2405901c-f3ff-4c4e-95b0-4324b375dcf2/image20260916-1-b1ppqq.webp",
+        "fileName": "yuriyuri020202U-avatar.webp",
+        "width": 500,
+        "height": 500,
+        "bytes": 9200,
+        "sha256": "2dce795f5394fa95792060f3495dda10befee512037800d88344229e0a5c5f58"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/4c0d118a-56cd-49f6-a8fa-12c382368fe0/image20260913-1-sv1yyj.webp",
+        "fileName": "yuriyuri020202U-cover.webp",
+        "width": 1500,
+        "height": 844,
+        "bytes": 81172,
+        "sha256": "2b45b6ce1388bed2a327eea145ef252b12d4e65f3fce3c6a430adc953f7b40cb"
+      }
+    },
+    {
+      "slug": "yusaaya1108t",
+      "name": "年下痴女のさや【寸止め・射精管理・連続射精】",
+      "profileUrl": "https://myfans.jp/yusaaya1108t",
+      "evidence": {
+        "pathname": "/yusaaya1108t",
+        "visibleHandle": "@yusaaya1108t",
+        "observedAt": "2026-12-17T16:48:15.775Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/923e4052-aad6-4245-ba4a-7b2aeb1ed3a3/IMG_3734.jpeg",
+        "fileName": "yusaaya1108t-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 41924,
+        "sha256": "d4239ae24711850b1195672df8df5c865bc73e8d18c240a4cad634f8bd0b5cdd"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/users/images/header/image/b8455e75-03c1-41f7-a15c-ca08c12d7e40/image20260129-1-40vtxc.webp",
+        "fileName": "yusaaya1108t-cover.webp",
+        "width": 1500,
+        "height": 846,
+        "bytes": 186410,
+        "sha256": "9b5b6d417fe183fd7709879c420fc818e5e747a98038f73213274ca84fe02bc6"
+      }
+    },
+    {
+      "slug": "yutty",
+      "name": "ゆってぃ@メンエス隠し撮り",
+      "profileUrl": "https://myfans.jp/yutty",
+      "evidence": {
+        "pathname": "/yutty",
+        "visibleHandle": "@yutty",
+        "observedAt": "2026-12-17T16:59:06.120Z"
+      },
+      "status": "ACQUIRED_COMPLETE",
+      "avatar": {
+        "role": "avatar",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/avatar_image/5d04c1ac-62df-46c8-9d68-8f01c3580b7a/1581228163.46.jpg",
+        "fileName": "yutty-avatar.jpg",
+        "width": 500,
+        "height": 500,
+        "bytes": 14182,
+        "sha256": "ed6f68438a990b4cc997f7ef0808c1284da378d692fa29843b12b47acb658eef"
+      },
+      "cover": {
+        "role": "cover",
+        "uniqueCandidateCount": 1,
+        "sourceUrl": "https://content.mfcdn.jp/uploads/user/banner_image/5d04c1ac-62df-46c8-9d68-8f01c3580b7a/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A_1.jpg",
+        "fileName": "yutty-cover.jpg",
+        "width": 1500,
+        "height": 750,
+        "bytes": 128345,
+        "sha256": "c0cbe90ea6a1a34831cdabcc6b7411190162d75734a8c9f6aae2b95f4e7ff6ef"
+      }
+    }
+  ]
+}
