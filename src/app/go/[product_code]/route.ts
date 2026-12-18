@@ -10,11 +10,12 @@ export async function GET(request: Request, { params }: { params: Promise<{ prod
   const requestedStore = new URL(request.url).searchParams.get("store");
   const store = requestedStore === "dmm" || requestedStore === "fanza" ? requestedStore : "other";
   const fallback = new URL(`/work/${encodeURIComponent(work.product_code)}`, request.url);
+  const salesLink = resolveSalesUrl(work.affiliate_url, work.official_url ?? null);
+  const destination = salesLink ? new URL(salesLink.url) : null;
+  // Select the verified destination independently of best-effort click logging.
   try {
-    const salesLink = resolveSalesUrl(work.affiliate_url, work.official_url ?? null);
-    const destination = salesLink ? new URL(salesLink.url) : null;
     const supabase = await createClient();
-    await supabase.from("affiliate_clicks").insert({
+    const { error } = await supabase.from("affiliate_clicks").insert({
       product_code: work.product_code,
       video_id: work.id,
       session_id: sessionFromCookieHeader(request.headers.get("cookie")),
@@ -24,8 +25,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ prod
       referrer: request.headers.get("referer")?.slice(0, 1000) ?? null,
       user_agent: request.headers.get("user-agent")?.slice(0, 500) ?? null,
     });
-    return NextResponse.redirect(destination ?? fallback, 307);
+    if (error) console.error("Failed to save affiliate click");
   } catch {
-    return NextResponse.redirect(fallback);
+    console.error("Failed to save affiliate click");
   }
+  return NextResponse.redirect(destination ?? fallback, 307);
 }
