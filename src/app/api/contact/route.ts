@@ -14,18 +14,22 @@ const schema = z.object({
 export async function POST(request: Request) {
   const parsed = schema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: "入力内容をご確認ください。" }, { status: 400 });
-  const { error } = await createAdminClient().from("contact_messages").insert({
-    name: parsed.data.name,
-    email: parsed.data.email,
-    subject: parsed.data.subject,
-    message: parsed.data.message,
-    status: "unread",
-    user_agent: request.headers.get("user-agent")?.slice(0, 500) ?? null,
-    referrer: request.headers.get("referer")?.slice(0, 1000) ?? null,
-  });
-  if (error) {
-    console.error("contact submission failed", error.message);
-    return NextResponse.json({ error: "送信できませんでした。時間をおいてお試しください。" }, { status: 500 });
+  try {
+    const { error } = await createAdminClient().from("contact_messages").insert({
+      name: parsed.data.name,
+      email: parsed.data.email,
+      subject: parsed.data.subject,
+      message: parsed.data.message,
+      status: "unread",
+      user_agent: request.headers.get("user-agent")?.slice(0, 500) ?? null,
+      referrer: request.headers.get("referer")?.slice(0, 1000) ?? null,
+    });
+    if (error) throw new Error("CONTACT_WRITE_FAILED");
+  } catch {
+    console.error("contact submission failed");
+    return NextResponse.json({ error: "送信できませんでした。時間をおいてお試しください。" }, {
+      status: 503, headers: { "Retry-After": "30", "Cache-Control": "no-store" },
+    });
   }
   return NextResponse.json({ accepted: true }, { status: 201 });
 }

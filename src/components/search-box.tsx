@@ -8,9 +8,14 @@ export function SearchBox() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [code, setCode] = useState("");
+  const query = searchParams.get("q")?.slice(0, 200) ?? "";
+  const [code, setCode] = useState(query);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    setCode(query);
+  }, [query]);
 
   useEffect(() => {
     setLoading(false);

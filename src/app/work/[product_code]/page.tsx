@@ -122,6 +122,7 @@ export default async function WorkPage({ params }: { params: Promise<{ product_c
           {work.work_tags.length > 0 && <div className="mt-4 flex flex-wrap gap-2">{work.work_tags.flatMap(({ tags }) => tags ? [<Link key={tags.id} href={`/tag/${encodeURIComponent(tags.name)}`} className="rounded-full bg-slate-800 px-3 py-1.5 text-xs text-violet-200 hover:bg-violet-900">#{tags.name}</Link>] : [])}</div>}
           <div className="mt-5 grid gap-3">
             {salesLink && <a href={`/go/${encodeURIComponent(work.product_code)}?store=fanza&source=work_detail`} target="_blank" rel={salesLink.isAffiliate ? "sponsored noreferrer" : "noreferrer"} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-red-600 to-orange-500 px-4 font-bold text-white shadow-lg shadow-orange-950/20 transition hover:brightness-110 active:scale-[0.985]"><ExternalLink className="size-5" />FANZA正規販売ページへ</a>}
+            {salesLink?.isAffiliate && <p className="text-center text-xs text-slate-500">PR / アフィリエイトリンクを含みます</p>}
           </div>
         </aside>
       </article>
