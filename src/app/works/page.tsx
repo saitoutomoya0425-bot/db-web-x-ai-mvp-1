@@ -58,16 +58,22 @@ export default async function WorksPage({
   const genre = params.genre?.slice(0, 100) ?? "";
   const maker = params.maker?.slice(0, 100) ?? "";
   const cursor = params.cursor?.slice(0, 2048);
-  const result = await getSourceAwareCatalogWorks({
-    limit: 96,
-    source: "fanza",
-    cursor,
-    sort,
-    genre: genre || undefined,
-    maker: maker || undefined,
-  });
-  if (result.invalidCursor) notFound();
-  const nextHref = result.nextCursor
+  const retryHref = worksHref({ sort, genre, maker, cursor });
+  let result: Awaited<ReturnType<typeof getSourceAwareCatalogWorks>> | null = null;
+  try {
+    result = await getSourceAwareCatalogWorks({
+      limit: 96,
+      source: "fanza",
+      cursor,
+      sort,
+      genre: genre || undefined,
+      maker: maker || undefined,
+    });
+  } catch {
+    console.error("WorksPage catalog query failed");
+  }
+  if (result?.invalidCursor) notFound();
+  const nextHref = result?.nextCursor
     ? worksHref({ sort, genre, maker, cursor: result.nextCursor })
     : null;
   return (
@@ -93,7 +99,11 @@ export default async function WorksPage({
         </form>
       </div>
       <nav aria-label="AV作品の探し方" className="mt-5 flex flex-wrap gap-3 text-sm text-violet-300">{[{ href: "/search", label: "品番で探す" }, { href: "/rankings/actress", label: "女優で探す" }, { href: "/makers", label: "メーカーで探す" }, { href: "/genres", label: "ジャンルで探す" }].map(item => <Link key={item.href} href={item.href} className="rounded-lg border border-white/10 px-4 py-2 hover:bg-white/5">{item.label}</Link>)}</nav>
-      <SourceAwarePaginatedWorkGrid works={result.works} nextHref={nextHref} className="mt-8" />
+      {result ? <SourceAwarePaginatedWorkGrid works={result.works} nextHref={nextHref} className="mt-8" />
+        : <div role="alert" className="mt-8 rounded-xl border border-amber-800 bg-amber-950/30 p-5 text-center text-amber-200">
+          <p>一時的に作品一覧を表示できません。時間をおいて再度お試しください。</p>
+          <a href={retryHref} className="mt-4 inline-flex rounded-lg bg-amber-200 px-4 py-2 text-sm font-bold text-amber-950 hover:bg-amber-100">再試行</a>
+        </div>}
     </main>
   );
 }

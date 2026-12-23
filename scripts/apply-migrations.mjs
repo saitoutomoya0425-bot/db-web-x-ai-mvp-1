@@ -35,6 +35,9 @@ try{
   await sql`create table if not exists public.app_schema_migrations(
     version text primary key,checksum text not null,applied_at timestamptz not null default now()
   )`;
+  // Keep the registry private even on a fresh database before other migrations run.
+  await sql`alter table public.app_schema_migrations enable row level security`;
+  await sql`revoke all privileges on table public.app_schema_migrations from public, anon, authenticated`;
   const applied=await sql`select version,checksum from public.app_schema_migrations`;
   const checksums=new Map(applied.map(row=>[row.version,row.checksum]));
   if(!applied.length){
