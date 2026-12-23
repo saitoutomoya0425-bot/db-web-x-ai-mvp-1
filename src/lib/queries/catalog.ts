@@ -1,6 +1,12 @@
 import { createClient } from "@/lib/supabase/server";
 import { toWorkDetails } from "@/lib/queries/public-works";
 export type CatalogSort="popular"|"new"|"newest"|"release"|"recommended";
+export class PublicCatalogUnavailableError extends Error {
+  constructor() {
+    super("Public catalog is temporarily unavailable");
+    this.name = "PublicCatalogUnavailableError";
+  }
+}
 export async function getCatalogWorks(options:{limit?:number;offset?:number;sort?:CatalogSort;genre?:string;maker?:string}={}){
   const supabase=await createClient(),limit=Math.min(Math.max(options.limit??24,1),1000),offset=Math.max(options.offset??0,0);
   let query=supabase.from("videos").select("*").eq("is_published",true);
@@ -11,7 +17,9 @@ export async function getCatalogWorks(options:{limit?:number;offset?:number;sort
   else if(options.sort==="recommended")query=query.order("favorite_count",{ascending:false}).order("popularity",{ascending:false}).order("created_at",{ascending:false});
   else query=query.order("popularity",{ascending:false}).order("created_at",{ascending:false});
   query=query.order("id",{ascending:true});
-  const {data}=await query.range(offset,offset+limit-1);return toWorkDetails(data);
+  const {data,error}=await query.range(offset,offset+limit-1);
+  if(error)throw new PublicCatalogUnavailableError();
+  return toWorkDetails(data);
 }
 export async function getMakerFacets(limit=100,offset=0){
   const supabase=await createClient(),{data,error}=await supabase.rpc("get_catalog_makers",{result_limit:limit,result_offset:offset});
