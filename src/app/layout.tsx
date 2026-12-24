@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", locale: "ja_JP", siteName: "おかずDB", title: "おかずDB", description: "品番・女優名・メーカー・シリーズ・ジャンルから作品情報を検索", images: [{ url: "/opengraph-image", alt: "おかずDB" }] },
   twitter: { card: "summary_large_image", images: ["/opengraph-image"] },
   alternates: { canonical: "/" },
+  verification: { google: "ZFkz3pE-MLaBv26yEyG2zhKqOLceJOSsoCShQsuFcRI" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
