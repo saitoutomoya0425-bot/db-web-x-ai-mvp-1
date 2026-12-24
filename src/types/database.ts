@@ -174,7 +174,12 @@ export type Database = {
         entity_type: string; entity_key: string; period: string; views: number; searches: number;
         clicks: number; score: number; rank: number | null; metadata: unknown; calculated_at: string;
       }>;
-      video_tags: Table<{ video_id: string; tag_id: string }, { video_id: string; tag_id: string }>;
+      video_tags: Omit<Table<{ video_id: string; tag_id: string }, { video_id: string; tag_id: string }>, "Relationships"> & {
+        Relationships: [
+          { foreignKeyName: "video_tags_video_id_fkey"; columns: ["video_id"]; isOneToOne: false; referencedRelation: "videos"; referencedColumns: ["id"] },
+          { foreignKeyName: "video_tags_tag_id_fkey"; columns: ["tag_id"]; isOneToOne: false; referencedRelation: "tags"; referencedColumns: ["id"] },
+        ];
+      };
       video_actresses: Table<
         {video_id:string;actress_id:string;position:number;created_at:string},
         {video_id:string;actress_id:string;position?:number;created_at?:string}

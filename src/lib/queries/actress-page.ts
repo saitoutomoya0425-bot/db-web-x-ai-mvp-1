@@ -1,6 +1,7 @@
 import { createClient } from "@/lib/supabase/server";
 import { toWorkDetails } from "@/lib/queries/public-works";
 import type { WorkDetail } from "@/types/database";
+import { PublicCatalogUnavailableError } from "@/lib/queries/catalog";
 
 export type ActressSort = "popular" | "release" | "maker";
 export type ActressLink = { name: string; workCount: number; popularity: number };
@@ -77,6 +78,7 @@ export async function getActressPageData(
   if (options.sort === "release") workQuery = workQuery.order("release_date", { ascending: false, nullsFirst: false });
   else if (options.sort === "maker") workQuery = workQuery.order("maker_name", { ascending: true });
   else workQuery = workQuery.order("popularity", { ascending: false });
+  workQuery = workQuery.order("created_at", { ascending: false }).order("id", { ascending: true });
 
   let totalQuery = supabase.from("videos").select("id", { count: "exact", head: true }).eq("is_published", true).eq("actress_name", name);
   if (safeQuery) totalQuery = totalQuery.or(`product_code.ilike.%${safeQuery}%,title.ilike.%${safeQuery}%,maker_name.ilike.%${safeQuery}%,series_name.ilike.%${safeQuery}%`);
@@ -85,6 +87,7 @@ export async function getActressPageData(
     totalQuery,
     supabase.from("videos").select("maker_name,genre").eq("is_published", true).eq("actress_name", name).limit(10_000),
   ]);
+  if (fallbackWorks.error || fallbackCount.error) throw new PublicCatalogUnavailableError();
   const makers = [...new Set((allOwnWorks.data ?? []).map((row) => row.maker_name).filter((value): value is string => Boolean(value)))];
   const genres = [...new Set((allOwnWorks.data ?? []).map((row) => row.genre).filter((value): value is string => Boolean(value)))];
   const [makerRows, genreRows] = await Promise.all([

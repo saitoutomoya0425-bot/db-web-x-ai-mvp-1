@@ -16,15 +16,18 @@ export function createPublicSitemapPlan(options: {
   site: string;
   fanzaCount: number;
   myFansCount: number;
+  myFansEnabled?: boolean;
 }): PublicSitemapPlan {
   const site = options.site.replace(/\/$/, "");
   const fanzaPages = pageCount(options.fanzaCount, FANZA_SITEMAP_PAGE_SIZE, 1);
-  const myFansPages = pageCount(options.myFansCount, MYFANS_SITEMAP_PAGE_SIZE);
+  const myFansEnabled = options.myFansEnabled ?? options.myFansCount > 0;
+  const myFansPages = myFansEnabled ? pageCount(options.myFansCount, MYFANS_SITEMAP_PAGE_SIZE) : 0;
   return {
     fanzaPages,
     myFansPages,
     entries: [
       `${site}/sitemaps/entities.xml`,
+      ...(myFansEnabled ? [`${site}/sitemaps/creators.xml`] : []),
       ...Array.from({ length: fanzaPages }, (_, page) => `${site}/sitemaps/${page}.xml`),
       ...Array.from({ length: myFansPages }, (_, page) => `${site}/sitemaps/myfans/${page}.xml`),
     ],

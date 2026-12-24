@@ -7,11 +7,12 @@ export class PublicCatalogUnavailableError extends Error {
     this.name = "PublicCatalogUnavailableError";
   }
 }
-export async function getCatalogWorks(options:{limit?:number;offset?:number;sort?:CatalogSort;genre?:string;maker?:string}={}){
+export async function getCatalogWorks(options:{limit?:number;offset?:number;sort?:CatalogSort;genre?:string;maker?:string;series?:string}={}){
   const supabase=await createClient(),limit=Math.min(Math.max(options.limit??24,1),1000),offset=Math.max(options.offset??0,0);
   let query=supabase.from("videos").select("*").eq("is_published",true);
   if(options.genre)query=query.eq("genre",options.genre);
   if(options.maker)query=query.eq("maker_name",options.maker);
+  if(options.series)query=query.eq("series_name",options.series);
   if(options.sort==="new"||options.sort==="newest")query=query.order("created_at",{ascending:false});
   else if(options.sort==="release")query=query.order("release_date",{ascending:false,nullsFirst:false});
   else if(options.sort==="recommended")query=query.order("favorite_count",{ascending:false}).order("popularity",{ascending:false}).order("created_at",{ascending:false});
