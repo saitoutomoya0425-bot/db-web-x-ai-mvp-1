@@ -13,7 +13,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ pag
   const { data, error } = await supabase.from("videos").select("product_code,updated_at").eq("is_published", true).order("id").range(start, start + FANZA_SITEMAP_PAGE_SIZE - 1);
   if (error) throw new Error("FANZA_SITEMAP_QUERY_FAILED");
   if (page > 0 && !(data ?? []).length) return new Response("Not found", { status: 404 });
-  const staticUrls = page === 0 ? ["", "/works", "/makers", "/genres", "/ranking", "/rankings", "/rankings/actress", "/rankings/maker", "/rankings/series", "/about", "/contact", "/privacy", "/disclaimer"].map((path) => ({ url: `${site}${path}`, modified: new Date().toISOString() })) : [];
+  const staticUrls = page === 0 ? ["", "/works", "/makers", "/genres", "/ranking", "/rankings", "/rankings/actress", "/rankings/maker", "/rankings/series", "/about", "/contact", "/privacy", "/disclaimer"].map((path) => ({ url: `${site}${path}`, modified: null })) : [];
   const urls = [
     ...staticUrls,
     ...(data ?? []).map((work) => ({ url: `${site}/work/${encodeURIComponent(work.product_code)}`, modified: work.updated_at as string | null })),

@@ -16,7 +16,7 @@ export async function generateMetadata({
   }
   const work = await getMyFansPublicWorkById((await params).post_id);
   if (!work) return { title: "作品が見つかりません", robots: { index: false, follow: false } };
-  const description = `${work.creatorName}「${work.title}」のMyFans作品情報。画像は掲載せず、公式作品ページへの導線を掲載しています。`;
+  const description = `${work.creatorName}「${work.title}」のMyFans作品情報。公開作品の情報と公式作品ページへのリンクを掲載しています。`;
   return {
     title: `${work.title}｜MyFans`,
     description,

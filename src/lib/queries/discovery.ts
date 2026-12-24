@@ -2,6 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { getPopularWorksPeriod, toWorkDetails } from "@/lib/queries/public-works";
 import type { WorkDetail } from "@/types/database";
 import { weightedRecommendationProvider } from "@/lib/recommendations/provider";
+import { PublicCatalogUnavailableError } from "@/lib/queries/catalog";
 
 export type RankingType = "actress" | "maker" | "series";
 export type MetricRank = { key: string; rank: number; score: number; searches: number; clicks: number; workCount: number };
@@ -30,12 +31,14 @@ export async function getRecommendedWorks(limit = 12): Promise<WorkDetail[]> {
 
 export async function getTagWorks(name: string, limit = 24, offset = 0) {
   const supabase = await createClient();
-  const { data: tag } = await supabase.from("tags").select("id,name").eq("name", name).maybeSingle();
+  const { data: tag, error: tagError } = await supabase.from("tags").select("id,name").eq("name", name).maybeSingle();
+  if (tagError) throw new PublicCatalogUnavailableError();
   if (!tag) return [];
-  const { data: links } = await supabase.from("video_tags").select("video_id").eq("tag_id", tag.id).range(offset, offset + limit - 1);
-  const ids = (links ?? []).map((link) => link.video_id);
-  if (!ids.length) return [];
-  const { data } = await supabase.from("videos").select("*").eq("is_published", true).in("id", ids).order("popularity", { ascending: false });
+  const { data, error } = await supabase.from("videos").select("*,video_tags!inner(tag_id)")
+    .eq("is_published", true).eq("video_tags.tag_id", tag.id)
+    .order("popularity", { ascending: false }).order("created_at", { ascending: false }).order("id", { ascending: true })
+    .range(offset, offset + limit - 1);
+  if (error) throw new PublicCatalogUnavailableError();
   return toWorkDetails(data);
 }
 
